@@ -1,11 +1,10 @@
 # Snippetresult
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**content** | [**Content**](Content.md) |  | [optional] 
+| Name        | Type                      | Description | Notes      |
+| ----------- | ------------------------- | ----------- | ---------- |
+| **content** | [**Content**](Content.md) |             | [optional] |
 
 ## Example
 
@@ -24,6 +23,5 @@ snippetresult_dict = snippetresult_instance.to_dict()
 # create an instance of Snippetresult from a dict
 snippetresult_from_dict = Snippetresult.from_dict(snippetresult_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

@@ -2,19 +2,19 @@
 
 All URIs are relative to *https://apihub.document360.io*
 
-Method | HTTP request | Description
-------------- | ------------- | -------------
-[**v2_translations_project_version_id_lang_code_get**](TranslationsApi.md#v2_translations_project_version_id_lang_code_get) | **GET** /v2/Translations/{projectVersionId}/{langCode} | Gets articles by translation status
-
+| Method                                                                                                                      | HTTP request                                           | Description                         |
+| --------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ | ----------------------------------- |
+| [**v2_translations_project_version_id_lang_code_get**](TranslationsApi.md#v2_translations_project_version_id_lang_code_get) | **GET** /v2/Translations/{projectVersionId}/{langCode} | Gets articles by translation status |
 
 # **v2_translations_project_version_id_lang_code_get**
+
 > GetArticleNotTranslatedResponse v2_translations_project_version_id_lang_code_get(project_version_id, lang_code, status=status)
 
 Gets articles by translation status
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -56,16 +56,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling TranslationsApi->v2_translations_project_version_id_lang_code_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **project_version_id** | **str**| The ID of the version | 
- **lang_code** | **str**| Language code of the version | [default to &#39;en&#39;]
- **status** | [**LanguageTranslationOption**](.md)| Article translation status  0 - None, 1 - Needs transation, 2 - Translated, 3 - In progress              Default Value is 0 (Need translation) | [optional] 
+| Name                   | Type                                 | Description                                                                                                                      | Notes             |
+| ---------------------- | ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| **project_version_id** | **str**                              | The ID of the version                                                                                                            |                   |
+| **lang_code**          | **str**                              | Language code of the version                                                                                                     | [default to 'en'] |
+| **status**             | [**LanguageTranslationOption**](.md) | Article translation status 0 - None, 1 - Needs transation, 2 - Translated, 3 - In progress Default Value is 0 (Need translation) | [optional]        |
 
 ### Return type
 
@@ -77,14 +74,13 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-

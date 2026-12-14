@@ -2,24 +2,24 @@
 
 All URIs are relative to *https://apihub.document360.io*
 
-Method | HTTP request | Description
-------------- | ------------- | -------------
-[**v2_api_references_api_reference_id_logs_get**](APIReferencesApi.md#v2_api_references_api_reference_id_logs_get) | **GET** /v2/APIReferences/{apiReferenceId}/Logs | Get all API reference logs
-[**v2_api_references_api_reference_id_logs_log_id_get**](APIReferencesApi.md#v2_api_references_api_reference_id_logs_log_id_get) | **GET** /v2/APIReferences/{apiReferenceId}/Logs/{logId} | Get errors and alerts of a log
-[**v2_api_references_delete**](APIReferencesApi.md#v2_api_references_delete) | **DELETE** /v2/APIReferences | Deletes an API reference
-[**v2_api_references_post**](APIReferencesApi.md#v2_api_references_post) | **POST** /v2/APIReferences | Import the API reference spec file
-[**v2_api_references_publish_post**](APIReferencesApi.md#v2_api_references_publish_post) | **POST** /v2/APIReferences/publish | Publishes an API reference
-[**v2_api_references_put**](APIReferencesApi.md#v2_api_references_put) | **PUT** /v2/APIReferences | Resync the API reference spec file
-
+| Method                                                                                                                           | HTTP request                                            | Description                        |
+| -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- | ---------------------------------- |
+| [**v2_api_references_api_reference_id_logs_get**](APIReferencesApi.md#v2_api_references_api_reference_id_logs_get)               | **GET** /v2/APIReferences/{apiReferenceId}/Logs         | Get all API reference logs         |
+| [**v2_api_references_api_reference_id_logs_log_id_get**](APIReferencesApi.md#v2_api_references_api_reference_id_logs_log_id_get) | **GET** /v2/APIReferences/{apiReferenceId}/Logs/{logId} | Get errors and alerts of a log     |
+| [**v2_api_references_delete**](APIReferencesApi.md#v2_api_references_delete)                                                     | **DELETE** /v2/APIReferences                            | Deletes an API reference           |
+| [**v2_api_references_post**](APIReferencesApi.md#v2_api_references_post)                                                         | **POST** /v2/APIReferences                              | Import the API reference spec file |
+| [**v2_api_references_publish_post**](APIReferencesApi.md#v2_api_references_publish_post)                                         | **POST** /v2/APIReferences/publish                      | Publishes an API reference         |
+| [**v2_api_references_put**](APIReferencesApi.md#v2_api_references_put)                                                           | **PUT** /v2/APIReferences                               | Resync the API reference spec file |
 
 # **v2_api_references_api_reference_id_logs_get**
+
 > ApiReferenceLogsWrapResponseCustomer v2_api_references_api_reference_id_logs_get(api_reference_id, page=page, results_per_page=results_per_page)
 
 Get all API reference logs
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -61,16 +61,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling APIReferencesApi->v2_api_references_api_reference_id_logs_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **api_reference_id** | **str**| The ID of the API reference | 
- **page** | **int**| Page number | [optional] [default to 1]
- **results_per_page** | **int**| Total logs per page | [optional] [default to 5]
+| Name                 | Type    | Description                 | Notes                     |
+| -------------------- | ------- | --------------------------- | ------------------------- |
+| **api_reference_id** | **str** | The ID of the API reference |                           |
+| **page**             | **int** | Page number                 | [optional] [default to 1] |
+| **results_per_page** | **int** | Total logs per page         | [optional] [default to 5] |
 
 ### Return type
 
@@ -82,26 +79,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_api_references_api_reference_id_logs_log_id_get**
+
 > GetLogsDetailsResponseCustomer v2_api_references_api_reference_id_logs_log_id_get(api_reference_id, log_id)
 
 Get errors and alerts of a log
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -142,15 +140,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling APIReferencesApi->v2_api_references_api_reference_id_logs_log_id_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **api_reference_id** | **str**| The ID of the API reference | 
- **log_id** | **str**| The ID of the log | 
+| Name                 | Type    | Description                 | Notes |
+| -------------------- | ------- | --------------------------- | ----- |
+| **api_reference_id** | **str** | The ID of the API reference |       |
+| **log_id**           | **str** | The ID of the log           |       |
 
 ### Return type
 
@@ -162,26 +157,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_api_references_delete**
+
 > DeleteApiReferenceResponseCustomer v2_api_references_delete(project_version_id, api_reference_id)
 
 Deletes an API reference
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -222,15 +218,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling APIReferencesApi->v2_api_references_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **project_version_id** | **str**| The ID of the project version | 
- **api_reference_id** | **str**| The ID ofthe API reference | 
+| Name                   | Type    | Description                   | Notes |
+| ---------------------- | ------- | ----------------------------- | ----- |
+| **project_version_id** | **str** | The ID of the project version |       |
+| **api_reference_id**   | **str** | The ID ofthe API reference    |       |
 
 ### Return type
 
@@ -242,26 +235,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_api_references_post**
+
 > ApiDocumentationImportResponseCustomer v2_api_references_post(project_version_id, user_id, force_import, url=url, file=file)
 
 Import the API reference spec file
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -305,18 +299,15 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling APIReferencesApi->v2_api_references_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **project_version_id** | **str**| The ID of the project version | 
- **user_id** | **str**| The ID of the team account | 
- **force_import** | **bool**| **true** : The errors and alerts will not be shown while importing the spec file            **false** : The errors and alerts will be shown while importing the spec file | [default to True]
- **url** | **str**| Url of the spec file | [optional] 
- **file** | **bytearray**| File path of the spec file | [optional] 
+| Name                   | Type          | Description                                                                                                                                                    | Notes             |
+| ---------------------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| **project_version_id** | **str**       | The ID of the project version                                                                                                                                  |                   |
+| **user_id**            | **str**       | The ID of the team account                                                                                                                                     |                   |
+| **force_import**       | **bool**      | **true** : The errors and alerts will not be shown while importing the spec file **false** : The errors and alerts will be shown while importing the spec file | [default to True] |
+| **url**                | **str**       | Url of the spec file                                                                                                                                           | [optional]        |
+| **file**               | **bytearray** | File path of the spec file                                                                                                                                     | [optional]        |
 
 ### Return type
 
@@ -328,26 +319,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: multipart/form-data
- - **Accept**: application/json
+- **Content-Type**: multipart/form-data
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_api_references_publish_post**
+
 > CustomerApiBaseResponse v2_api_references_publish_post(api_reference_publish_request_customer=api_reference_publish_request_customer)
 
 Publishes an API reference
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -388,14 +380,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling APIReferencesApi->v2_api_references_publish_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **api_reference_publish_request_customer** | [**ApiReferencePublishRequestCustomer**](ApiReferencePublishRequestCustomer.md)|  | [optional] 
+| Name                                       | Type                                                                            | Description | Notes      |
+| ------------------------------------------ | ------------------------------------------------------------------------------- | ----------- | ---------- |
+| **api_reference_publish_request_customer** | [**ApiReferencePublishRequestCustomer**](ApiReferencePublishRequestCustomer.md) |             | [optional] |
 
 ### Return type
 
@@ -407,26 +396,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_api_references_put**
+
 > ApiDocumentationResyncResponseCustomer v2_api_references_put(api_reference_id, project_version_id, user_id, force_import, url=url, file=file)
 
 Resync the API reference spec file
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -471,19 +461,16 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling APIReferencesApi->v2_api_references_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **api_reference_id** | **str**| The ID of the API reference | 
- **project_version_id** | **str**| The ID of the project version | 
- **user_id** | **str**| The ID of the team account | 
- **force_import** | **bool**| **true** : The errors and alerts will not be shown while resyncing the spec file       **false** : The errors and alerts will be shown while resyncing the spec file | [default to True]
- **url** | **str**| Url of the spec file | [optional] 
- **file** | **bytearray**| File path of the spec file | [optional] 
+| Name                   | Type          | Description                                                                                                                                                    | Notes             |
+| ---------------------- | ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
+| **api_reference_id**   | **str**       | The ID of the API reference                                                                                                                                    |                   |
+| **project_version_id** | **str**       | The ID of the project version                                                                                                                                  |                   |
+| **user_id**            | **str**       | The ID of the team account                                                                                                                                     |                   |
+| **force_import**       | **bool**      | **true** : The errors and alerts will not be shown while resyncing the spec file **false** : The errors and alerts will be shown while resyncing the spec file | [default to True] |
+| **url**                | **str**       | Url of the spec file                                                                                                                                           | [optional]        |
+| **file**               | **bytearray** | File path of the spec file                                                                                                                                     | [optional]        |
 
 ### Return type
 
@@ -495,15 +482,14 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: multipart/form-data
- - **Accept**: application/json
+- **Content-Type**: multipart/form-data
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-

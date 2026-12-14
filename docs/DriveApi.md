@@ -2,33 +2,33 @@
 
 All URIs are relative to *https://apihub.document360.io*
 
-Method | HTTP request | Description
-------------- | ------------- | -------------
-[**v2_drive_folders_delete_file_status_task_id_get**](DriveApi.md#v2_drive_folders_delete_file_status_task_id_get) | **GET** /v2/Drive/Folders/DeleteFile/Status/{taskId} | Get status of the delete file operation
-[**v2_drive_folders_files_post**](DriveApi.md#v2_drive_folders_files_post) | **POST** /v2/Drive/Folders/Files | Add file in to drive
-[**v2_drive_folders_folder_id_delete**](DriveApi.md#v2_drive_folders_folder_id_delete) | **DELETE** /v2/Drive/Folders/{folderId} | Delete a folder
-[**v2_drive_folders_folder_id_file_id_copy_post**](DriveApi.md#v2_drive_folders_folder_id_file_id_copy_post) | **POST** /v2/Drive/Folders/{folderId}/{fileId}/Copy | Copy file from one folder to another
-[**v2_drive_folders_folder_id_file_id_delete**](DriveApi.md#v2_drive_folders_folder_id_file_id_delete) | **DELETE** /v2/Drive/Folders/{folderId}/{fileId} | Delete file using file ID
-[**v2_drive_folders_folder_id_file_id_get**](DriveApi.md#v2_drive_folders_folder_id_file_id_get) | **GET** /v2/Drive/Folders/{folderId}/{fileId} | Gets file information
-[**v2_drive_folders_folder_id_file_id_put**](DriveApi.md#v2_drive_folders_folder_id_file_id_put) | **PUT** /v2/Drive/Folders/{folderId}/{fileId} | Move a file with file ID
-[**v2_drive_folders_folder_id_file_id_tags_bulkdelete_post**](DriveApi.md#v2_drive_folders_folder_id_file_id_tags_bulkdelete_post) | **POST** /v2/Drive/Folders/{folderId}/{fileId}/Tags/Bulkdelete | Delete tags from files
-[**v2_drive_folders_folder_id_file_id_tags_post**](DriveApi.md#v2_drive_folders_folder_id_file_id_tags_post) | **POST** /v2/Drive/Folders/{folderId}/{fileId}/Tags | Add tags in a file using file ID
-[**v2_drive_folders_folder_id_get**](DriveApi.md#v2_drive_folders_folder_id_get) | **GET** /v2/Drive/Folders/{folderId} | Gets folder information by folder ID
-[**v2_drive_folders_get**](DriveApi.md#v2_drive_folders_get) | **GET** /v2/Drive/Folders | Gets folders information
-[**v2_drive_folders_post**](DriveApi.md#v2_drive_folders_post) | **POST** /v2/Drive/Folders | Add new folder in drive
-[**v2_drive_folders_put**](DriveApi.md#v2_drive_folders_put) | **PUT** /v2/Drive/Folders | Update a folder with ID
-[**v2_drive_media_files_project_version_id_article_id_lang_code_get**](DriveApi.md#v2_drive_media_files_project_version_id_article_id_lang_code_get) | **GET** /v2/Drive/MediaFiles/{projectVersionId}/{articleId}/{langCode} | Get all media files inserted in the article
-[**v2_drive_search_get**](DriveApi.md#v2_drive_search_get) | **GET** /v2/Drive/Search | Drive search - files and folders
-
+| Method                                                                                                                                               | HTTP request                                                           | Description                                 |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | ------------------------------------------- |
+| [**v2_drive_folders_delete_file_status_task_id_get**](DriveApi.md#v2_drive_folders_delete_file_status_task_id_get)                                   | **GET** /v2/Drive/Folders/DeleteFile/Status/{taskId}                   | Get status of the delete file operation     |
+| [**v2_drive_folders_files_post**](DriveApi.md#v2_drive_folders_files_post)                                                                           | **POST** /v2/Drive/Folders/Files                                       | Add file in to drive                        |
+| [**v2_drive_folders_folder_id_delete**](DriveApi.md#v2_drive_folders_folder_id_delete)                                                               | **DELETE** /v2/Drive/Folders/{folderId}                                | Delete a folder                             |
+| [**v2_drive_folders_folder_id_file_id_copy_post**](DriveApi.md#v2_drive_folders_folder_id_file_id_copy_post)                                         | **POST** /v2/Drive/Folders/{folderId}/{fileId}/Copy                    | Copy file from one folder to another        |
+| [**v2_drive_folders_folder_id_file_id_delete**](DriveApi.md#v2_drive_folders_folder_id_file_id_delete)                                               | **DELETE** /v2/Drive/Folders/{folderId}/{fileId}                       | Delete file using file ID                   |
+| [**v2_drive_folders_folder_id_file_id_get**](DriveApi.md#v2_drive_folders_folder_id_file_id_get)                                                     | **GET** /v2/Drive/Folders/{folderId}/{fileId}                          | Gets file information                       |
+| [**v2_drive_folders_folder_id_file_id_put**](DriveApi.md#v2_drive_folders_folder_id_file_id_put)                                                     | **PUT** /v2/Drive/Folders/{folderId}/{fileId}                          | Move a file with file ID                    |
+| [**v2_drive_folders_folder_id_file_id_tags_bulkdelete_post**](DriveApi.md#v2_drive_folders_folder_id_file_id_tags_bulkdelete_post)                   | **POST** /v2/Drive/Folders/{folderId}/{fileId}/Tags/Bulkdelete         | Delete tags from files                      |
+| [**v2_drive_folders_folder_id_file_id_tags_post**](DriveApi.md#v2_drive_folders_folder_id_file_id_tags_post)                                         | **POST** /v2/Drive/Folders/{folderId}/{fileId}/Tags                    | Add tags in a file using file ID            |
+| [**v2_drive_folders_folder_id_get**](DriveApi.md#v2_drive_folders_folder_id_get)                                                                     | **GET** /v2/Drive/Folders/{folderId}                                   | Gets folder information by folder ID        |
+| [**v2_drive_folders_get**](DriveApi.md#v2_drive_folders_get)                                                                                         | **GET** /v2/Drive/Folders                                              | Gets folders information                    |
+| [**v2_drive_folders_post**](DriveApi.md#v2_drive_folders_post)                                                                                       | **POST** /v2/Drive/Folders                                             | Add new folder in drive                     |
+| [**v2_drive_folders_put**](DriveApi.md#v2_drive_folders_put)                                                                                         | **PUT** /v2/Drive/Folders                                              | Update a folder with ID                     |
+| [**v2_drive_media_files_project_version_id_article_id_lang_code_get**](DriveApi.md#v2_drive_media_files_project_version_id_article_id_lang_code_get) | **GET** /v2/Drive/MediaFiles/{projectVersionId}/{articleId}/{langCode} | Get all media files inserted in the article |
+| [**v2_drive_search_get**](DriveApi.md#v2_drive_search_get)                                                                                           | **GET** /v2/Drive/Search                                               | Drive search - files and folders            |
 
 # **v2_drive_folders_delete_file_status_task_id_get**
+
 > GetCustomerTaskStatusResponse v2_drive_folders_delete_file_status_task_id_get(task_id)
 
 Get status of the delete file operation
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -68,14 +68,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_folders_delete_file_status_task_id_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **task_id** | **str**| The task ID of the file deleted | 
+| Name        | Type    | Description                     | Notes |
+| ----------- | ------- | ------------------------------- | ----- |
+| **task_id** | **str** | The task ID of the file deleted |       |
 
 ### Return type
 
@@ -87,26 +84,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_folders_files_post**
+
 > AddMediaFileResponseCustomer v2_drive_folders_files_post(drive_folder_id, user_id, files)
 
 Add file in to drive
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -148,16 +146,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_folders_files_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **drive_folder_id** | **str**| The folder ID | 
- **user_id** | **str**| The ID of the team account | 
- **files** | **List[bytearray]**| File collection -The maximum file size upload limit is 40MB | 
+| Name                | Type                | Description                                                 | Notes |
+| ------------------- | ------------------- | ----------------------------------------------------------- | ----- |
+| **drive_folder_id** | **str**             | The folder ID                                               |       |
+| **user_id**         | **str**             | The ID of the team account                                  |       |
+| **files**           | **List[bytearray]** | File collection -The maximum file size upload limit is 40MB |       |
 
 ### Return type
 
@@ -169,26 +164,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: multipart/form-data
- - **Accept**: application/json
+- **Content-Type**: multipart/form-data
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_folders_folder_id_delete**
+
 > CustomerApiBaseResponse v2_drive_folders_folder_id_delete(folder_id)
 
 Delete a folder
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -228,14 +224,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_folders_folder_id_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **folder_id** | **str**| The ID of the folder in Drive | 
+| Name          | Type    | Description                   | Notes |
+| ------------- | ------- | ----------------------------- | ----- |
+| **folder_id** | **str** | The ID of the folder in Drive |       |
 
 ### Return type
 
@@ -247,26 +240,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_folders_folder_id_file_id_copy_post**
+
 > CustomerApiBaseResponse v2_drive_folders_folder_id_file_id_copy_post(folder_id, file_id)
 
 Copy file from one folder to another
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -307,15 +301,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_folders_folder_id_file_id_copy_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **folder_id** | **str**| Target folder ID | 
- **file_id** | **str**| Selected file ID | 
+| Name          | Type    | Description      | Notes |
+| ------------- | ------- | ---------------- | ----- |
+| **folder_id** | **str** | Target folder ID |       |
+| **file_id**   | **str** | Selected file ID |       |
 
 ### Return type
 
@@ -327,26 +318,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_folders_folder_id_file_id_delete**
+
 > DeleteMediaFileResponseCustomer v2_drive_folders_folder_id_file_id_delete(folder_id, file_id)
 
 Delete file using file ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -387,15 +379,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_folders_folder_id_file_id_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **folder_id** | **str**| The ID of the folder in Drive | 
- **file_id** | **str**| The ID of the file in Drive | 
+| Name          | Type    | Description                   | Notes |
+| ------------- | ------- | ----------------------------- | ----- |
+| **folder_id** | **str** | The ID of the folder in Drive |       |
+| **file_id**   | **str** | The ID of the file in Drive   |       |
 
 ### Return type
 
@@ -407,26 +396,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_folders_folder_id_file_id_get**
+
 > MediaFileAndTagsMetaDataResponseCustomer v2_drive_folders_folder_id_file_id_get(folder_id, file_id, append_sas_token=append_sas_token)
 
 Gets file information
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -468,16 +458,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_folders_folder_id_file_id_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **folder_id** | **str**| The ID of drive folder | 
- **file_id** | **str**| The ID of file | 
- **append_sas_token** | **bool**| Set this to false to exclude appending SAS token for images/files | [optional] [default to False]
+| Name                 | Type     | Description                                                       | Notes                         |
+| -------------------- | -------- | ----------------------------------------------------------------- | ----------------------------- |
+| **folder_id**        | **str**  | The ID of drive folder                                            |                               |
+| **file_id**          | **str**  | The ID of file                                                    |                               |
+| **append_sas_token** | **bool** | Set this to false to exclude appending SAS token for images/files | [optional] [default to False] |
 
 ### Return type
 
@@ -489,26 +476,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_folders_folder_id_file_id_put**
+
 > CustomerApiBaseResponse v2_drive_folders_folder_id_file_id_put(folder_id, file_id)
 
 Move a file with file ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -549,15 +537,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_folders_folder_id_file_id_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **folder_id** | **str**| The ID of target folder | 
- **file_id** | **str**| The ID of file | 
+| Name          | Type    | Description             | Notes |
+| ------------- | ------- | ----------------------- | ----- |
+| **folder_id** | **str** | The ID of target folder |       |
+| **file_id**   | **str** | The ID of file          |       |
 
 ### Return type
 
@@ -569,26 +554,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_folders_folder_id_file_id_tags_bulkdelete_post**
+
 > MediaFileDataResponseCustomer v2_drive_folders_folder_id_file_id_tags_bulkdelete_post(folder_id, file_id, user_id, request_body)
 
 Delete tags from files
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -631,17 +617,14 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_folders_folder_id_file_id_tags_bulkdelete_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **folder_id** | **str**| The folder ID | 
- **file_id** | **str**| The file ID | 
- **user_id** | **str**| Team account ID | 
- **request_body** | [**List[str]**](str.md)| List of tag Ids | 
+| Name             | Type                    | Description     | Notes |
+| ---------------- | ----------------------- | --------------- | ----- |
+| **folder_id**    | **str**                 | The folder ID   |       |
+| **file_id**      | **str**                 | The file ID     |       |
+| **user_id**      | **str**                 | Team account ID |       |
+| **request_body** | [**List[str]**](str.md) | List of tag Ids |       |
 
 ### Return type
 
@@ -653,26 +636,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_folders_folder_id_file_id_tags_post**
+
 > MediaFileDataResponseCustomer v2_drive_folders_folder_id_file_id_tags_post(folder_id, file_id, user_id, request_body)
 
 Add tags in a file using file ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -715,17 +699,14 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_folders_folder_id_file_id_tags_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **folder_id** | **str**| The folder ID | 
- **file_id** | **str**| The file ID | 
- **user_id** | **str**| Team account ID | 
- **request_body** | [**List[str]**](str.md)| List of tag names | 
+| Name             | Type                    | Description       | Notes |
+| ---------------- | ----------------------- | ----------------- | ----- |
+| **folder_id**    | **str**                 | The folder ID     |       |
+| **file_id**      | **str**                 | The file ID       |       |
+| **user_id**      | **str**                 | Team account ID   |       |
+| **request_body** | [**List[str]**](str.md) | List of tag names |       |
 
 ### Return type
 
@@ -737,26 +718,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_folders_folder_id_get**
+
 > GetMediaFolderWithIdCustomer v2_drive_folders_folder_id_get(folder_id, append_sas_token=append_sas_token, page_no=page_no, take=take)
 
 Gets folder information by folder ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -799,17 +781,14 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_folders_folder_id_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **folder_id** | **str**| The ID of the folder in Drive | 
- **append_sas_token** | **bool**| Set this to false to exclude appending SAS token for images/files | [optional] [default to False]
- **page_no** | **int**| Specify the page to retrieve. Page numbers are zero-based. Therefore, to retrieve the 10th page, you need to set page&#x3D;9 | [optional] [default to 0]
- **take** | **int**| The number of results per page | [optional] [default to 20]
+| Name                 | Type     | Description                                                                                                             | Notes                         |
+| -------------------- | -------- | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| **folder_id**        | **str**  | The ID of the folder in Drive                                                                                           |                               |
+| **append_sas_token** | **bool** | Set this to false to exclude appending SAS token for images/files                                                       | [optional] [default to False] |
+| **page_no**          | **int**  | Specify the page to retrieve. Page numbers are zero-based. Therefore, to retrieve the 10th page, you need to set page=9 | [optional] [default to 0]     |
+| **take**             | **int**  | The number of results per page                                                                                          | [optional] [default to 20]    |
 
 ### Return type
 
@@ -821,26 +800,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_folders_get**
+
 > GetMediaFolderResponseCustomer v2_drive_folders_get()
 
 Gets folders information
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -879,8 +859,6 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_folders_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
 This endpoint does not need any parameter.
@@ -895,26 +873,27 @@ This endpoint does not need any parameter.
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_folders_post**
+
 > MediaFolderMetaDataResponseCustomer v2_drive_folders_post(add_media_folder_request_customer=add_media_folder_request_customer)
 
 Add new folder in drive
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -955,14 +934,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_folders_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **add_media_folder_request_customer** | [**AddMediaFolderRequestCustomer**](AddMediaFolderRequestCustomer.md)|  | [optional] 
+| Name                                  | Type                                                                  | Description | Notes      |
+| ------------------------------------- | --------------------------------------------------------------------- | ----------- | ---------- |
+| **add_media_folder_request_customer** | [**AddMediaFolderRequestCustomer**](AddMediaFolderRequestCustomer.md) |             | [optional] |
 
 ### Return type
 
@@ -974,26 +950,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_folders_put**
+
 > MediaFolderMetaDataResponseCustomer v2_drive_folders_put(folder_id, update_media_folder_request_customer)
 
 Update a folder with ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1035,15 +1012,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_folders_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **folder_id** | **str**| The ID of drive folder | 
- **update_media_folder_request_customer** | [**UpdateMediaFolderRequestCustomer**](UpdateMediaFolderRequestCustomer.md)|  | 
+| Name                                     | Type                                                                        | Description            | Notes |
+| ---------------------------------------- | --------------------------------------------------------------------------- | ---------------------- | ----- |
+| **folder_id**                            | **str**                                                                     | The ID of drive folder |       |
+| **update_media_folder_request_customer** | [**UpdateMediaFolderRequestCustomer**](UpdateMediaFolderRequestCustomer.md) |                        |       |
 
 ### Return type
 
@@ -1055,26 +1029,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_media_files_project_version_id_article_id_lang_code_get**
+
 > GetDriveFilesInArticleDataCustomer v2_drive_media_files_project_version_id_article_id_lang_code_get(project_version_id, article_id, lang_code, append_sas_token=append_sas_token)
 
 Get all media files inserted in the article
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1117,17 +1092,14 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_media_files_project_version_id_article_id_lang_code_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **project_version_id** | **str**| The ID of the project version | 
- **article_id** | **str**| The ID of the article | 
- **lang_code** | **str**| Language code of the article | 
- **append_sas_token** | **bool**| Set this to false to exclude appending SAS token for images/files | [optional] [default to False]
+| Name                   | Type     | Description                                                       | Notes                         |
+| ---------------------- | -------- | ----------------------------------------------------------------- | ----------------------------- |
+| **project_version_id** | **str**  | The ID of the project version                                     |                               |
+| **article_id**         | **str**  | The ID of the article                                             |                               |
+| **lang_code**          | **str**  | Language code of the article                                      |                               |
+| **append_sas_token**   | **bool** | Set this to false to exclude appending SAS token for images/files | [optional] [default to False] |
 
 ### Return type
 
@@ -1139,26 +1111,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_drive_search_get**
+
 > AllFilesWithCountResponseCustomer v2_drive_search_get(search_keyword=search_keyword, page_no=page_no, take=take, allow_images_only=allow_images_only, user_ids=user_ids, filter_from_date=filter_from_date, filter_to_date=filter_to_date, filter_tags=filter_tags)
 
 Drive search - files and folders
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1205,21 +1178,18 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling DriveApi->v2_drive_search_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **search_keyword** | **str**| Keyword to search file items from drive | [optional] 
- **page_no** | **int**| Specify the page to retrieve. Page numbers are zero-based. Therefore, to retrieve the 10th page, you need to set page&#x3D;9 | [optional] [default to 0]
- **take** | **int**| The number of results per page | [optional] [default to 20]
- **allow_images_only** | **bool**| Allow images only in response | [optional] [default to False]
- **user_ids** | [**List[str]**](str.md)| Find by userId | [optional] 
- **filter_from_date** | **datetime**| Filter using from-date | [optional] 
- **filter_to_date** | **datetime**| Filter using to-date | [optional] 
- **filter_tags** | [**List[str]**](str.md)| Filter using tagIds | [optional] 
+| Name                  | Type                    | Description                                                                                                             | Notes                         |
+| --------------------- | ----------------------- | ----------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| **search_keyword**    | **str**                 | Keyword to search file items from drive                                                                                 | [optional]                    |
+| **page_no**           | **int**                 | Specify the page to retrieve. Page numbers are zero-based. Therefore, to retrieve the 10th page, you need to set page=9 | [optional] [default to 0]     |
+| **take**              | **int**                 | The number of results per page                                                                                          | [optional] [default to 20]    |
+| **allow_images_only** | **bool**                | Allow images only in response                                                                                           | [optional] [default to False] |
+| **user_ids**          | [**List[str]**](str.md) | Find by userId                                                                                                          | [optional]                    |
+| **filter_from_date**  | **datetime**            | Filter using from-date                                                                                                  | [optional]                    |
+| **filter_to_date**    | **datetime**            | Filter using to-date                                                                                                    | [optional]                    |
+| **filter_tags**       | [**List[str]**](str.md) | Filter using tagIds                                                                                                     | [optional]                    |
 
 ### Return type
 
@@ -1231,15 +1201,14 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-

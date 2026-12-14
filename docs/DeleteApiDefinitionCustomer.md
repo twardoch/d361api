@@ -1,12 +1,11 @@
 # DeleteApiDefinitionCustomer
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**api_reference_id** | **str** | The ID of the API reference | [optional] 
-**details** | **str** | Status message | [optional] 
+| Name                 | Type    | Description                 | Notes      |
+| -------------------- | ------- | --------------------------- | ---------- |
+| **api_reference_id** | **str** | The ID of the API reference | [optional] |
+| **details**          | **str** | Status message              | [optional] |
 
 ## Example
 
@@ -25,6 +24,5 @@ delete_api_definition_customer_dict = delete_api_definition_customer_instance.to
 # create an instance of DeleteApiDefinitionCustomer from a dict
 delete_api_definition_customer_from_dict = DeleteApiDefinitionCustomer.from_dict(delete_api_definition_customer_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

@@ -1,13 +1,12 @@
 # CategoryMeta
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**language_id** | **str** |  | [optional] 
-**id** | **str** |  | [optional] 
-**version_id** | **str** |  | [optional] 
+| Name            | Type    | Description | Notes      |
+| --------------- | ------- | ----------- | ---------- |
+| **language_id** | **str** |             | [optional] |
+| **id**          | **str** |             | [optional] |
+| **version_id**  | **str** |             | [optional] |
 
 ## Example
 
@@ -26,6 +25,5 @@ category_meta_dict = category_meta_instance.to_dict()
 # create an instance of CategoryMeta from a dict
 category_meta_from_dict = CategoryMeta.from_dict(category_meta_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

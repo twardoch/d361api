@@ -1,12 +1,11 @@
 # BulkUnpublishCategory
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**category_id** | **str** | The ID of the category | 
-**version_number** | **int** | The version number of the category to be unpublished | 
+| Name               | Type    | Description                                          | Notes |
+| ------------------ | ------- | ---------------------------------------------------- | ----- |
+| **category_id**    | **str** | The ID of the category                               |       |
+| **version_number** | **int** | The version number of the category to be unpublished |       |
 
 ## Example
 
@@ -25,6 +24,5 @@ bulk_unpublish_category_dict = bulk_unpublish_category_instance.to_dict()
 # create an instance of BulkUnpublishCategory from a dict
 bulk_unpublish_category_from_dict = BulkUnpublishCategory.from_dict(bulk_unpublish_category_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

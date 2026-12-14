@@ -1,17 +1,16 @@
 # TeamAccountSummaryCustomer
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**user_id** | **str** | The ID of the user | [optional] 
-**first_name** | **str** | First name of the user | [optional] 
-**last_name** | **str** | Last name of the user | [optional] 
-**email_id** | **str** | Email address of the user | [optional] 
-**profile_logo_url** | **str** | Profile image URL of the user | [optional] 
-**portal_role** | **str** | The name of the portal role | [optional] 
-**last_login_at** | **datetime** | Last login date of the user | [optional] 
+| Name                 | Type         | Description                   | Notes      |
+| -------------------- | ------------ | ----------------------------- | ---------- |
+| **user_id**          | **str**      | The ID of the user            | [optional] |
+| **first_name**       | **str**      | First name of the user        | [optional] |
+| **last_name**        | **str**      | Last name of the user         | [optional] |
+| **email_id**         | **str**      | Email address of the user     | [optional] |
+| **profile_logo_url** | **str**      | Profile image URL of the user | [optional] |
+| **portal_role**      | **str**      | The name of the portal role   | [optional] |
+| **last_login_at**    | **datetime** | Last login date of the user   | [optional] |
 
 ## Example
 
@@ -30,6 +29,5 @@ team_account_summary_customer_dict = team_account_summary_customer_instance.to_d
 # create an instance of TeamAccountSummaryCustomer from a dict
 team_account_summary_customer_from_dict = TeamAccountSummaryCustomer.from_dict(team_account_summary_customer_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

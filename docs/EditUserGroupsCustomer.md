@@ -1,12 +1,11 @@
 # EditUserGroupsCustomer
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**associated_groups** | **List[str]** | An array of group IDs in which the team account is associated. | 
-**is_invitation_id** | **bool** | Applicable only for SSO team accounts. If temporary invitation ID is passed as team account ID, then set this to true. | [optional] 
+| Name                  | Type          | Description                                                                                                            | Notes      |
+| --------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------- | ---------- |
+| **associated_groups** | **List[str]** | An array of group IDs in which the team account is associated.                                                         |            |
+| **is_invitation_id**  | **bool**      | Applicable only for SSO team accounts. If temporary invitation ID is passed as team account ID, then set this to true. | [optional] |
 
 ## Example
 
@@ -25,6 +24,5 @@ edit_user_groups_customer_dict = edit_user_groups_customer_instance.to_dict()
 # create an instance of EditUserGroupsCustomer from a dict
 edit_user_groups_customer_from_dict = EditUserGroupsCustomer.from_dict(edit_user_groups_customer_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

@@ -1,14 +1,13 @@
 # BulkPublishCategory
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**category_id** | **str** | The ID of the category | 
-**user_id** | **str** | The ID of the team account responsible for the publish | 
-**version_number** | **int** | Version number of the category page | 
-**publish_message** | **str** | Publish message for the category | [optional] 
+| Name                | Type    | Description                                            | Notes      |
+| ------------------- | ------- | ------------------------------------------------------ | ---------- |
+| **category_id**     | **str** | The ID of the category                                 |            |
+| **user_id**         | **str** | The ID of the team account responsible for the publish |            |
+| **version_number**  | **int** | Version number of the category page                    |            |
+| **publish_message** | **str** | Publish message for the category                       | [optional] |
 
 ## Example
 
@@ -27,6 +26,5 @@ bulk_publish_category_dict = bulk_publish_category_instance.to_dict()
 # create an instance of BulkPublishCategory from a dict
 bulk_publish_category_from_dict = BulkPublishCategory.from_dict(bulk_publish_category_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

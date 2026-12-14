@@ -1,12 +1,11 @@
 # TagsMetaDataCustomer
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**id** | **str** | The tag ID | [optional] 
-**tag_name** | **str** | The tag name | [optional] 
+| Name         | Type    | Description  | Notes      |
+| ------------ | ------- | ------------ | ---------- |
+| **id**       | **str** | The tag ID   | [optional] |
+| **tag_name** | **str** | The tag name | [optional] |
 
 ## Example
 
@@ -25,6 +24,5 @@ tags_meta_data_customer_dict = tags_meta_data_customer_instance.to_dict()
 # create an instance of TagsMetaDataCustomer from a dict
 tags_meta_data_customer_from_dict = TagsMetaDataCustomer.from_dict(tags_meta_data_customer_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

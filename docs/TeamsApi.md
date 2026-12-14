@@ -2,28 +2,28 @@
 
 All URIs are relative to *https://apihub.document360.io*
 
-Method | HTTP request | Description
-------------- | ------------- | -------------
-[**v2_teams_email_exists_get**](TeamsApi.md#v2_teams_email_exists_get) | **GET** /v2/Teams/email-exists | Checks if email already exists in the project
-[**v2_teams_get**](TeamsApi.md#v2_teams_get) | **GET** /v2/Teams | Get all team accounts
-[**v2_teams_groups_get**](TeamsApi.md#v2_teams_groups_get) | **GET** /v2/Teams/groups | Get all user groups
-[**v2_teams_post**](TeamsApi.md#v2_teams_post) | **POST** /v2/Teams | Adds a new Team Account
-[**v2_teams_roles_get**](TeamsApi.md#v2_teams_roles_get) | **GET** /v2/Teams/roles | Get all available roles including default as well as custom roles
-[**v2_teams_user_id_content_put**](TeamsApi.md#v2_teams_user_id_content_put) | **PUT** /v2/Teams/{userId}/content | Update the content roles of an individual user
-[**v2_teams_user_id_delete**](TeamsApi.md#v2_teams_user_id_delete) | **DELETE** /v2/Teams/{userId} | Deletes a user with an ID
-[**v2_teams_user_id_get**](TeamsApi.md#v2_teams_user_id_get) | **GET** /v2/Teams/{userId} | Get complete user details by id
-[**v2_teams_user_id_groups_put**](TeamsApi.md#v2_teams_user_id_groups_put) | **PUT** /v2/Teams/{userId}/groups | Modify the groups associated with the user
-[**v2_teams_user_id_portal_put**](TeamsApi.md#v2_teams_user_id_portal_put) | **PUT** /v2/Teams/{userId}/portal | Update the portal role of a individual user
-
+| Method                                                                       | HTTP request                       | Description                                                       |
+| ---------------------------------------------------------------------------- | ---------------------------------- | ----------------------------------------------------------------- |
+| [**v2_teams_email_exists_get**](TeamsApi.md#v2_teams_email_exists_get)       | **GET** /v2/Teams/email-exists     | Checks if email already exists in the project                     |
+| [**v2_teams_get**](TeamsApi.md#v2_teams_get)                                 | **GET** /v2/Teams                  | Get all team accounts                                             |
+| [**v2_teams_groups_get**](TeamsApi.md#v2_teams_groups_get)                   | **GET** /v2/Teams/groups           | Get all user groups                                               |
+| [**v2_teams_post**](TeamsApi.md#v2_teams_post)                               | **POST** /v2/Teams                 | Adds a new Team Account                                           |
+| [**v2_teams_roles_get**](TeamsApi.md#v2_teams_roles_get)                     | **GET** /v2/Teams/roles            | Get all available roles including default as well as custom roles |
+| [**v2_teams_user_id_content_put**](TeamsApi.md#v2_teams_user_id_content_put) | **PUT** /v2/Teams/{userId}/content | Update the content roles of an individual user                    |
+| [**v2_teams_user_id_delete**](TeamsApi.md#v2_teams_user_id_delete)           | **DELETE** /v2/Teams/{userId}      | Deletes a user with an ID                                         |
+| [**v2_teams_user_id_get**](TeamsApi.md#v2_teams_user_id_get)                 | **GET** /v2/Teams/{userId}         | Get complete user details by id                                   |
+| [**v2_teams_user_id_groups_put**](TeamsApi.md#v2_teams_user_id_groups_put)   | **PUT** /v2/Teams/{userId}/groups  | Modify the groups associated with the user                        |
+| [**v2_teams_user_id_portal_put**](TeamsApi.md#v2_teams_user_id_portal_put)   | **PUT** /v2/Teams/{userId}/portal  | Update the portal role of a individual user                       |
 
 # **v2_teams_email_exists_get**
+
 > EmailExistsResponse v2_teams_email_exists_get(email_id, is_an_sso_user=is_an_sso_user)
 
 Checks if email already exists in the project
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -64,15 +64,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling TeamsApi->v2_teams_email_exists_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **email_id** | **str**| Provide email address that has to be checked against the current team account list | 
- **is_an_sso_user** | **bool**| Filter SSO team accounts | [optional] [default to False]
+| Name               | Type     | Description                                                                        | Notes                         |
+| ------------------ | -------- | ---------------------------------------------------------------------------------- | ----------------------------- |
+| **email_id**       | **str**  | Provide email address that has to be checked against the current team account list |                               |
+| **is_an_sso_user** | **bool** | Filter SSO team accounts                                                           | [optional] [default to False] |
 
 ### Return type
 
@@ -84,26 +81,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_teams_get**
+
 > TeamAccountSummaryCustomerListCustomerApiResponse v2_teams_get(skip=skip, take=take)
 
 Get all team accounts
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -144,15 +142,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling TeamsApi->v2_teams_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **skip** | **int**| Specify the number of records to be bypassed and return the remaining results. The default value is 0. | [optional] [default to 0]
- **take** | **int**| Specify the number of records to be retrieved. The default value is 20. | [optional] [default to 20]
+| Name     | Type    | Description                                                                                            | Notes                      |
+| -------- | ------- | ------------------------------------------------------------------------------------------------------ | -------------------------- |
+| **skip** | **int** | Specify the number of records to be bypassed and return the remaining results. The default value is 0. | [optional] [default to 0]  |
+| **take** | **int** | Specify the number of records to be retrieved. The default value is 20.                                | [optional] [default to 20] |
 
 ### Return type
 
@@ -164,25 +159,26 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_teams_groups_get**
+
 > TeamAccountGroupSummaryCustomerListCustomerApiResponse v2_teams_groups_get()
 
 Get all user groups
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -221,8 +217,6 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling TeamsApi->v2_teams_groups_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
 This endpoint does not need any parameter.
@@ -237,25 +231,26 @@ This endpoint does not need any parameter.
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_teams_post**
+
 > AddUserDataCustomerApiResponse v2_teams_post(add_team_account_customer=add_team_account_customer)
 
 Adds a new Team Account
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -296,14 +291,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling TeamsApi->v2_teams_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **add_team_account_customer** | [**AddTeamAccountCustomer**](AddTeamAccountCustomer.md)|  | [optional] 
+| Name                          | Type                                                    | Description | Notes      |
+| ----------------------------- | ------------------------------------------------------- | ----------- | ---------- |
+| **add_team_account_customer** | [**AddTeamAccountCustomer**](AddTeamAccountCustomer.md) |             | [optional] |
 
 ### Return type
 
@@ -315,26 +307,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_teams_roles_get**
+
 > RoleMetaDataListCustomerApiResponse v2_teams_roles_get()
 
 Get all available roles including default as well as custom roles
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -373,8 +366,6 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling TeamsApi->v2_teams_roles_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
 This endpoint does not need any parameter.
@@ -389,25 +380,26 @@ This endpoint does not need any parameter.
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_teams_user_id_content_put**
+
 > BooleanCustomerApiResponse v2_teams_user_id_content_put(user_id, edit_content_role_customer=edit_content_role_customer)
 
 Update the content roles of an individual user
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -449,15 +441,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling TeamsApi->v2_teams_user_id_content_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **user_id** | **str**| The ID of the team account for which the content role has to be updated | 
- **edit_content_role_customer** | [**EditContentRoleCustomer**](EditContentRoleCustomer.md)|  | [optional] 
+| Name                           | Type                                                      | Description                                                             | Notes      |
+| ------------------------------ | --------------------------------------------------------- | ----------------------------------------------------------------------- | ---------- |
+| **user_id**                    | **str**                                                   | The ID of the team account for which the content role has to be updated |            |
+| **edit_content_role_customer** | [**EditContentRoleCustomer**](EditContentRoleCustomer.md) |                                                                         | [optional] |
 
 ### Return type
 
@@ -469,26 +458,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_teams_user_id_delete**
+
 > CustomerApiBaseResponse v2_teams_user_id_delete(user_id)
 
 Deletes a user with an ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -528,14 +518,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling TeamsApi->v2_teams_user_id_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **user_id** | **str**| The ID of the team account to be deleted | 
+| Name        | Type    | Description                              | Notes |
+| ----------- | ------- | ---------------------------------------- | ----- |
+| **user_id** | **str** | The ID of the team account to be deleted |       |
 
 ### Return type
 
@@ -547,26 +534,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_teams_user_id_get**
+
 > CompleteUserInfoCustomerCustomerApiResponse v2_teams_user_id_get(user_id)
 
 Get complete user details by id
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -606,14 +594,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling TeamsApi->v2_teams_user_id_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **user_id** | **str**| The ID of the team account | 
+| Name        | Type    | Description                | Notes |
+| ----------- | ------- | -------------------------- | ----- |
+| **user_id** | **str** | The ID of the team account |       |
 
 ### Return type
 
@@ -625,26 +610,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_teams_user_id_groups_put**
+
 > BooleanCustomerApiResponse v2_teams_user_id_groups_put(user_id, edit_user_groups_customer=edit_user_groups_customer)
 
 Modify the groups associated with the user
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -686,15 +672,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling TeamsApi->v2_teams_user_id_groups_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **user_id** | **str**| The ID of the team account | 
- **edit_user_groups_customer** | [**EditUserGroupsCustomer**](EditUserGroupsCustomer.md)|  | [optional] 
+| Name                          | Type                                                    | Description                | Notes      |
+| ----------------------------- | ------------------------------------------------------- | -------------------------- | ---------- |
+| **user_id**                   | **str**                                                 | The ID of the team account |            |
+| **edit_user_groups_customer** | [**EditUserGroupsCustomer**](EditUserGroupsCustomer.md) |                            | [optional] |
 
 ### Return type
 
@@ -706,26 +689,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_teams_user_id_portal_put**
+
 > BooleanCustomerApiResponse v2_teams_user_id_portal_put(user_id, edit_portal_role_customer=edit_portal_role_customer)
 
 Update the portal role of a individual user
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -767,15 +751,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling TeamsApi->v2_teams_user_id_portal_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **user_id** | **str**| The ID of the team account for which the portal role has to be updated | 
- **edit_portal_role_customer** | [**EditPortalRoleCustomer**](EditPortalRoleCustomer.md)|  | [optional] 
+| Name                          | Type                                                    | Description                                                            | Notes      |
+| ----------------------------- | ------------------------------------------------------- | ---------------------------------------------------------------------- | ---------- |
+| **user_id**                   | **str**                                                 | The ID of the team account for which the portal role has to be updated |            |
+| **edit_portal_role_customer** | [**EditPortalRoleCustomer**](EditPortalRoleCustomer.md) |                                                                        | [optional] |
 
 ### Return type
 
@@ -787,15 +768,14 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-

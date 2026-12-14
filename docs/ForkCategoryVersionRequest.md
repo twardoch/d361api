@@ -1,13 +1,12 @@
 # ForkCategoryVersionRequest
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**version_number** | **int** | The version number of the category page | 
-**user_id** | **str** | The ID of the team account | 
-**lang_code** | **str** | Language code of the category | 
+| Name               | Type    | Description                             | Notes |
+| ------------------ | ------- | --------------------------------------- | ----- |
+| **version_number** | **int** | The version number of the category page |       |
+| **user_id**        | **str** | The ID of the team account              |       |
+| **lang_code**      | **str** | Language code of the category           |       |
 
 ## Example
 
@@ -26,6 +25,5 @@ fork_category_version_request_dict = fork_category_version_request_instance.to_d
 # create an instance of ForkCategoryVersionRequest from a dict
 fork_category_version_request_from_dict = ForkCategoryVersionRequest.from_dict(fork_category_version_request_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

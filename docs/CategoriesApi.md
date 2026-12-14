@@ -2,47 +2,47 @@
 
 All URIs are relative to *https://apihub.document360.io*
 
-Method | HTTP request | Description
-------------- | ------------- | -------------
-[**v2_categories_bulkcreate_post**](CategoriesApi.md#v2_categories_bulkcreate_post) | **POST** /v2/Categories/bulkcreate | Adds multiple Categories
-[**v2_categories_bulkdelete_category_versions_delete**](CategoriesApi.md#v2_categories_bulkdelete_category_versions_delete) | **DELETE** /v2/Categories/bulkdelete-category-versions | Delete multiple category versions
-[**v2_categories_bulkpublish_lang_code_delete**](CategoriesApi.md#v2_categories_bulkpublish_lang_code_delete) | **DELETE** /v2/Categories/bulkpublish/{langCode} | Unpublishes multiple categories
-[**v2_categories_bulkpublish_lang_code_post**](CategoriesApi.md#v2_categories_bulkpublish_lang_code_post) | **POST** /v2/Categories/bulkpublish/{langCode} | Publishes multiple categories
-[**v2_categories_bulkupdate_content_put**](CategoriesApi.md#v2_categories_bulkupdate_content_put) | **PUT** /v2/Categories/bulkupdateContent | Update multiple page categories
-[**v2_categories_category_id_content_lang_code_get**](CategoriesApi.md#v2_categories_category_id_content_lang_code_get) | **GET** /v2/Categories/{categoryId}/content/{langCode} | Get category page with an ID
-[**v2_categories_category_id_content_lang_code_put**](CategoriesApi.md#v2_categories_category_id_content_lang_code_put) | **PUT** /v2/Categories/{categoryId}/content/{langCode} | Update a category page content with the ID
-[**v2_categories_category_id_delete**](CategoriesApi.md#v2_categories_category_id_delete) | **DELETE** /v2/Categories/{categoryId} | Deletes an category with an ID
-[**v2_categories_category_id_fork_put**](CategoriesApi.md#v2_categories_category_id_fork_put) | **PUT** /v2/Categories/{categoryId}/fork | Fork category page with an id
-[**v2_categories_category_id_get**](CategoriesApi.md#v2_categories_category_id_get) | **GET** /v2/Categories/{categoryId} | Get category with an ID
-[**v2_categories_category_id_lang_code_publish_delete**](CategoriesApi.md#v2_categories_category_id_lang_code_publish_delete) | **DELETE** /v2/Categories/{categoryId}/{langCode}/publish | Unpublishes a page category with an id
-[**v2_categories_category_id_lang_code_publish_post**](CategoriesApi.md#v2_categories_category_id_lang_code_publish_post) | **POST** /v2/Categories/{categoryId}/{langCode}/publish | Publishes an category with an id
-[**v2_categories_category_id_lang_code_settings_get**](CategoriesApi.md#v2_categories_category_id_lang_code_settings_get) | **GET** /v2/Categories/{categoryId}/{langCode}/settings | Get settings for the Category
-[**v2_categories_category_id_lang_code_settings_put**](CategoriesApi.md#v2_categories_category_id_lang_code_settings_put) | **PUT** /v2/Categories/{categoryId}/{langCode}/settings | Update settings for the category
-[**v2_categories_category_id_lang_code_update_description_put**](CategoriesApi.md#v2_categories_category_id_lang_code_update_description_put) | **PUT** /v2/Categories/{categoryId}/{langCode}/updateDescription | Update the category description
-[**v2_categories_category_id_lang_code_version_version_number_delete**](CategoriesApi.md#v2_categories_category_id_lang_code_version_version_number_delete) | **DELETE** /v2/Categories/{categoryId}/{langCode}/version/{versionNumber} | Delete category Version
-[**v2_categories_category_id_lang_codeversions_get**](CategoriesApi.md#v2_categories_category_id_lang_codeversions_get) | **GET** /v2/Categories/{categoryId}/{langCode}versions | Get category page versions
-[**v2_categories_category_id_publish_post**](CategoriesApi.md#v2_categories_category_id_publish_post) | **POST** /v2/Categories/{categoryId}/publish | Publishes an category with an id
-[**v2_categories_category_id_put**](CategoriesApi.md#v2_categories_category_id_put) | **PUT** /v2/Categories/{categoryId} | Update a category with the ID
-[**v2_categories_category_id_settings_get**](CategoriesApi.md#v2_categories_category_id_settings_get) | **GET** /v2/Categories/{categoryId}/settings | Get settings for the Category
-[**v2_categories_category_id_settings_put**](CategoriesApi.md#v2_categories_category_id_settings_put) | **PUT** /v2/Categories/{categoryId}/settings | Update settings for the category
-[**v2_categories_category_id_update_category_type_put**](CategoriesApi.md#v2_categories_category_id_update_category_type_put) | **PUT** /v2/Categories/{categoryId}/updateCategoryType | Update the Category Type
-[**v2_categories_category_id_update_description_put**](CategoriesApi.md#v2_categories_category_id_update_description_put) | **PUT** /v2/Categories/{categoryId}/updateDescription | Update the category description
-[**v2_categories_category_id_version_version_number_delete**](CategoriesApi.md#v2_categories_category_id_version_version_number_delete) | **DELETE** /v2/Categories/{categoryId}/version/{versionNumber} | Delete category Version
-[**v2_categories_category_id_versions_get**](CategoriesApi.md#v2_categories_category_id_versions_get) | **GET** /v2/Categories/{categoryId}/versions | Get category page versions
-[**v2_categories_category_id_versions_lang_code_version_number_get**](CategoriesApi.md#v2_categories_category_id_versions_lang_code_version_number_get) | **GET** /v2/Categories/{categoryId}/versions/{langCode}/{versionNumber} | Get category page content with an ID
-[**v2_categories_category_id_versions_version_number_get**](CategoriesApi.md#v2_categories_category_id_versions_version_number_get) | **GET** /v2/Categories/{categoryId}/versions/{versionNumber} | Get category page content with an ID
-[**v2_categories_post**](CategoriesApi.md#v2_categories_post) | **POST** /v2/Categories | Adds a new category
-[**v2_categories_update_workflow_post**](CategoriesApi.md#v2_categories_update_workflow_post) | **POST** /v2/Categories/update-workflow | Update workflow status of the page categories
-
+| Method                                                                                                                                                      | HTTP request                                                              | Description                                   |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- | --------------------------------------------- |
+| [**v2_categories_bulkcreate_post**](CategoriesApi.md#v2_categories_bulkcreate_post)                                                                         | **POST** /v2/Categories/bulkcreate                                        | Adds multiple Categories                      |
+| [**v2_categories_bulkdelete_category_versions_delete**](CategoriesApi.md#v2_categories_bulkdelete_category_versions_delete)                                 | **DELETE** /v2/Categories/bulkdelete-category-versions                    | Delete multiple category versions             |
+| [**v2_categories_bulkpublish_lang_code_delete**](CategoriesApi.md#v2_categories_bulkpublish_lang_code_delete)                                               | **DELETE** /v2/Categories/bulkpublish/{langCode}                          | Unpublishes multiple categories               |
+| [**v2_categories_bulkpublish_lang_code_post**](CategoriesApi.md#v2_categories_bulkpublish_lang_code_post)                                                   | **POST** /v2/Categories/bulkpublish/{langCode}                            | Publishes multiple categories                 |
+| [**v2_categories_bulkupdate_content_put**](CategoriesApi.md#v2_categories_bulkupdate_content_put)                                                           | **PUT** /v2/Categories/bulkupdateContent                                  | Update multiple page categories               |
+| [**v2_categories_category_id_content_lang_code_get**](CategoriesApi.md#v2_categories_category_id_content_lang_code_get)                                     | **GET** /v2/Categories/{categoryId}/content/{langCode}                    | Get category page with an ID                  |
+| [**v2_categories_category_id_content_lang_code_put**](CategoriesApi.md#v2_categories_category_id_content_lang_code_put)                                     | **PUT** /v2/Categories/{categoryId}/content/{langCode}                    | Update a category page content with the ID    |
+| [**v2_categories_category_id_delete**](CategoriesApi.md#v2_categories_category_id_delete)                                                                   | **DELETE** /v2/Categories/{categoryId}                                    | Deletes an category with an ID                |
+| [**v2_categories_category_id_fork_put**](CategoriesApi.md#v2_categories_category_id_fork_put)                                                               | **PUT** /v2/Categories/{categoryId}/fork                                  | Fork category page with an id                 |
+| [**v2_categories_category_id_get**](CategoriesApi.md#v2_categories_category_id_get)                                                                         | **GET** /v2/Categories/{categoryId}                                       | Get category with an ID                       |
+| [**v2_categories_category_id_lang_code_publish_delete**](CategoriesApi.md#v2_categories_category_id_lang_code_publish_delete)                               | **DELETE** /v2/Categories/{categoryId}/{langCode}/publish                 | Unpublishes a page category with an id        |
+| [**v2_categories_category_id_lang_code_publish_post**](CategoriesApi.md#v2_categories_category_id_lang_code_publish_post)                                   | **POST** /v2/Categories/{categoryId}/{langCode}/publish                   | Publishes an category with an id              |
+| [**v2_categories_category_id_lang_code_settings_get**](CategoriesApi.md#v2_categories_category_id_lang_code_settings_get)                                   | **GET** /v2/Categories/{categoryId}/{langCode}/settings                   | Get settings for the Category                 |
+| [**v2_categories_category_id_lang_code_settings_put**](CategoriesApi.md#v2_categories_category_id_lang_code_settings_put)                                   | **PUT** /v2/Categories/{categoryId}/{langCode}/settings                   | Update settings for the category              |
+| [**v2_categories_category_id_lang_code_update_description_put**](CategoriesApi.md#v2_categories_category_id_lang_code_update_description_put)               | **PUT** /v2/Categories/{categoryId}/{langCode}/updateDescription          | Update the category description               |
+| [**v2_categories_category_id_lang_code_version_version_number_delete**](CategoriesApi.md#v2_categories_category_id_lang_code_version_version_number_delete) | **DELETE** /v2/Categories/{categoryId}/{langCode}/version/{versionNumber} | Delete category Version                       |
+| [**v2_categories_category_id_lang_codeversions_get**](CategoriesApi.md#v2_categories_category_id_lang_codeversions_get)                                     | **GET** /v2/Categories/{categoryId}/{langCode}versions                    | Get category page versions                    |
+| [**v2_categories_category_id_publish_post**](CategoriesApi.md#v2_categories_category_id_publish_post)                                                       | **POST** /v2/Categories/{categoryId}/publish                              | Publishes an category with an id              |
+| [**v2_categories_category_id_put**](CategoriesApi.md#v2_categories_category_id_put)                                                                         | **PUT** /v2/Categories/{categoryId}                                       | Update a category with the ID                 |
+| [**v2_categories_category_id_settings_get**](CategoriesApi.md#v2_categories_category_id_settings_get)                                                       | **GET** /v2/Categories/{categoryId}/settings                              | Get settings for the Category                 |
+| [**v2_categories_category_id_settings_put**](CategoriesApi.md#v2_categories_category_id_settings_put)                                                       | **PUT** /v2/Categories/{categoryId}/settings                              | Update settings for the category              |
+| [**v2_categories_category_id_update_category_type_put**](CategoriesApi.md#v2_categories_category_id_update_category_type_put)                               | **PUT** /v2/Categories/{categoryId}/updateCategoryType                    | Update the Category Type                      |
+| [**v2_categories_category_id_update_description_put**](CategoriesApi.md#v2_categories_category_id_update_description_put)                                   | **PUT** /v2/Categories/{categoryId}/updateDescription                     | Update the category description               |
+| [**v2_categories_category_id_version_version_number_delete**](CategoriesApi.md#v2_categories_category_id_version_version_number_delete)                     | **DELETE** /v2/Categories/{categoryId}/version/{versionNumber}            | Delete category Version                       |
+| [**v2_categories_category_id_versions_get**](CategoriesApi.md#v2_categories_category_id_versions_get)                                                       | **GET** /v2/Categories/{categoryId}/versions                              | Get category page versions                    |
+| [**v2_categories_category_id_versions_lang_code_version_number_get**](CategoriesApi.md#v2_categories_category_id_versions_lang_code_version_number_get)     | **GET** /v2/Categories/{categoryId}/versions/{langCode}/{versionNumber}   | Get category page content with an ID          |
+| [**v2_categories_category_id_versions_version_number_get**](CategoriesApi.md#v2_categories_category_id_versions_version_number_get)                         | **GET** /v2/Categories/{categoryId}/versions/{versionNumber}              | Get category page content with an ID          |
+| [**v2_categories_post**](CategoriesApi.md#v2_categories_post)                                                                                               | **POST** /v2/Categories                                                   | Adds a new category                           |
+| [**v2_categories_update_workflow_post**](CategoriesApi.md#v2_categories_update_workflow_post)                                                               | **POST** /v2/Categories/update-workflow                                   | Update workflow status of the page categories |
 
 # **v2_categories_bulkcreate_post**
+
 > BulkCreateCategoryResponse v2_categories_bulkcreate_post(add_category_request=add_category_request)
 
 Adds multiple Categories
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -83,14 +83,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_bulkcreate_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **add_category_request** | [**List[AddCategoryRequest]**](AddCategoryRequest.md)|  | [optional] 
+| Name                     | Type                                                  | Description | Notes      |
+| ------------------------ | ----------------------------------------------------- | ----------- | ---------- |
+| **add_category_request** | [**List[AddCategoryRequest]**](AddCategoryRequest.md) |             | [optional] |
 
 ### Return type
 
@@ -102,26 +99,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_bulkdelete_category_versions_delete**
+
 > BulkDeleteCategoryVersionResponse v2_categories_bulkdelete_category_versions_delete(category_id, lang_code, category_version_numbers)
 
 Delete multiple category versions
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -163,16 +161,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_bulkdelete_category_versions_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the Category | 
- **lang_code** | **str**| Language code of the category | 
- **category_version_numbers** | [**List[int]**](int.md)| Array of category version numbers to be deleted | 
+| Name                         | Type                    | Description                                     | Notes |
+| ---------------------------- | ----------------------- | ----------------------------------------------- | ----- |
+| **category_id**              | **str**                 | The ID of the Category                          |       |
+| **lang_code**                | **str**                 | Language code of the category                   |       |
+| **category_version_numbers** | [**List[int]**](int.md) | Array of category version numbers to be deleted |       |
 
 ### Return type
 
@@ -184,25 +179,26 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_bulkpublish_lang_code_delete**
+
 > BulkUnpublishCategoryResponse v2_categories_bulkpublish_lang_code_delete(lang_code, bulk_unpublish_category_request=bulk_unpublish_category_request)
 
 Unpublishes multiple categories
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -244,15 +240,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_bulkpublish_lang_code_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **lang_code** | **str**| Language code of the category | [default to &#39;en&#39;]
- **bulk_unpublish_category_request** | [**BulkUnpublishCategoryRequest**](BulkUnpublishCategoryRequest.md)|  | [optional] 
+| Name                                | Type                                                                | Description                   | Notes             |
+| ----------------------------------- | ------------------------------------------------------------------- | ----------------------------- | ----------------- |
+| **lang_code**                       | **str**                                                             | Language code of the category | [default to 'en'] |
+| **bulk_unpublish_category_request** | [**BulkUnpublishCategoryRequest**](BulkUnpublishCategoryRequest.md) |                               | [optional]        |
 
 ### Return type
 
@@ -264,26 +257,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_bulkpublish_lang_code_post**
+
 > BulkPublishCategoryResponse v2_categories_bulkpublish_lang_code_post(lang_code, bulk_publish_category=bulk_publish_category)
 
 Publishes multiple categories
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -325,15 +319,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_bulkpublish_lang_code_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **lang_code** | **str**| Language code of the category | [default to &#39;en&#39;]
- **bulk_publish_category** | [**List[BulkPublishCategory]**](BulkPublishCategory.md)|  | [optional] 
+| Name                      | Type                                                    | Description                   | Notes             |
+| ------------------------- | ------------------------------------------------------- | ----------------------------- | ----------------- |
+| **lang_code**             | **str**                                                 | Language code of the category | [default to 'en'] |
+| **bulk_publish_category** | [**List[BulkPublishCategory]**](BulkPublishCategory.md) |                               | [optional]        |
 
 ### Return type
 
@@ -345,26 +336,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_bulkupdate_content_put**
+
 > BulkUpdateCategoryContentResponse v2_categories_bulkupdate_content_put(update_category_content_request=update_category_content_request)
 
 Update multiple page categories
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -405,14 +397,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_bulkupdate_content_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **update_category_content_request** | [**List[UpdateCategoryContentRequest]**](UpdateCategoryContentRequest.md)|  | [optional] 
+| Name                                | Type                                                                      | Description | Notes      |
+| ----------------------------------- | ------------------------------------------------------------------------- | ----------- | ---------- |
+| **update_category_content_request** | [**List[UpdateCategoryContentRequest]**](UpdateCategoryContentRequest.md) |             | [optional] |
 
 ### Return type
 
@@ -424,26 +413,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_content_lang_code_get**
+
 > GetCategoryContentResponse v2_categories_category_id_content_lang_code_get(category_id, lang_code, is_for_display=is_for_display, is_published=is_published, append_sas_token=append_sas_token)
 
 Get category page with an ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -487,18 +477,15 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_content_lang_code_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **lang_code** | **str**| Language code of the category | [default to &#39;en&#39;]
- **is_for_display** | **bool**| Set this to true, if you are displaying the category to the end-user. If **true**, the content of snippets or variables appears in the category. Note: If the value is true, ensure that the article content is not passed for *update* category endpoints. | [optional] [default to False]
- **is_published** | **bool**| To get latest published article, **set isPublished as true.** | [optional] [default to False]
- **append_sas_token** | **bool**| Set this to false to exclude appending SAS token for images/files | [optional] [default to True]
+| Name                 | Type     | Description                                                                                                                                                                                                                                                 | Notes                         |
+| -------------------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| **category_id**      | **str**  | The ID of the category                                                                                                                                                                                                                                      |                               |
+| **lang_code**        | **str**  | Language code of the category                                                                                                                                                                                                                               | [default to 'en']             |
+| **is_for_display**   | **bool** | Set this to true, if you are displaying the category to the end-user. If **true**, the content of snippets or variables appears in the category. Note: If the value is true, ensure that the article content is not passed for *update* category endpoints. | [optional] [default to False] |
+| **is_published**     | **bool** | To get latest published article, **set isPublished as true.**                                                                                                                                                                                               | [optional] [default to False] |
+| **append_sas_token** | **bool** | Set this to false to exclude appending SAS token for images/files                                                                                                                                                                                           | [optional] [default to True]  |
 
 ### Return type
 
@@ -510,26 +497,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_content_lang_code_put**
+
 > UpdateCategoryContentCustomerResponse v2_categories_category_id_content_lang_code_put(category_id, lang_code, update_category_content_customer_request=update_category_content_customer_request)
 
 Update a category page content with the ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -572,16 +560,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_content_lang_code_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **lang_code** | **str**| Language code of the category | [default to &#39;en&#39;]
- **update_category_content_customer_request** | [**UpdateCategoryContentCustomerRequest**](UpdateCategoryContentCustomerRequest.md)|  | [optional] 
+| Name                                         | Type                                                                                | Description                   | Notes             |
+| -------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------- | ----------------- |
+| **category_id**                              | **str**                                                                             | The ID of the category        |                   |
+| **lang_code**                                | **str**                                                                             | Language code of the category | [default to 'en'] |
+| **update_category_content_customer_request** | [**UpdateCategoryContentCustomerRequest**](UpdateCategoryContentCustomerRequest.md) |                               | [optional]        |
 
 ### Return type
 
@@ -593,26 +578,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_delete**
+
 > CustomerApiBaseResponse v2_categories_category_id_delete(category_id)
 
 Deletes an category with an ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -652,14 +638,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
+| Name            | Type    | Description            | Notes |
+| --------------- | ------- | ---------------------- | ----- |
+| **category_id** | **str** | The ID of the category |       |
 
 ### Return type
 
@@ -671,26 +654,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_fork_put**
+
 > ForkCategoryVersionResponse v2_categories_category_id_fork_put(category_id, fork_category_version_request=fork_category_version_request)
 
 Fork category page with an id
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -732,15 +716,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_fork_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| ID of the category | 
- **fork_category_version_request** | [**ForkCategoryVersionRequest**](ForkCategoryVersionRequest.md)|  | [optional] 
+| Name                              | Type                                                            | Description        | Notes      |
+| --------------------------------- | --------------------------------------------------------------- | ------------------ | ---------- |
+| **category_id**                   | **str**                                                         | ID of the category |            |
+| **fork_category_version_request** | [**ForkCategoryVersionRequest**](ForkCategoryVersionRequest.md) |                    | [optional] |
 
 ### Return type
 
@@ -752,26 +733,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_get**
+
 > GetCategoryResponse v2_categories_category_id_get(category_id, lang_code=lang_code)
 
 Get category with an ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -812,15 +794,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **lang_code** | **str**| If the language code is empty, the default language of the category will be taken into account. | [optional] 
+| Name            | Type    | Description                                                                                     | Notes      |
+| --------------- | ------- | ----------------------------------------------------------------------------------------------- | ---------- |
+| **category_id** | **str** | The ID of the category                                                                          |            |
+| **lang_code**   | **str** | If the language code is empty, the default language of the category will be taken into account. | [optional] |
 
 ### Return type
 
@@ -832,26 +811,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_lang_code_publish_delete**
+
 > BulkCreateCategoryResponse v2_categories_category_id_lang_code_publish_delete(category_id, lang_code, unpublish_category_request=unpublish_category_request)
 
 Unpublishes a page category with an id
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -894,16 +874,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_lang_code_publish_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **lang_code** | **str**| Language code of the category | [default to &#39;en&#39;]
- **unpublish_category_request** | [**UnpublishCategoryRequest**](UnpublishCategoryRequest.md)|  | [optional] 
+| Name                           | Type                                                        | Description                   | Notes             |
+| ------------------------------ | ----------------------------------------------------------- | ----------------------------- | ----------------- |
+| **category_id**                | **str**                                                     | The ID of the category        |                   |
+| **lang_code**                  | **str**                                                     | Language code of the category | [default to 'en'] |
+| **unpublish_category_request** | [**UnpublishCategoryRequest**](UnpublishCategoryRequest.md) |                               | [optional]        |
 
 ### Return type
 
@@ -915,26 +892,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_lang_code_publish_post**
+
 > BulkCreateCategoryResponse v2_categories_category_id_lang_code_publish_post(category_id, lang_code, publish_category_request=publish_category_request)
 
 Publishes an category with an id
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -977,16 +955,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_lang_code_publish_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **lang_code** | **str**| Language code of the category | [default to &#39;en&#39;]
- **publish_category_request** | [**PublishCategoryRequest**](PublishCategoryRequest.md)|  | [optional] 
+| Name                         | Type                                                    | Description                   | Notes             |
+| ---------------------------- | ------------------------------------------------------- | ----------------------------- | ----------------- |
+| **category_id**              | **str**                                                 | The ID of the category        |                   |
+| **lang_code**                | **str**                                                 | Language code of the category | [default to 'en'] |
+| **publish_category_request** | [**PublishCategoryRequest**](PublishCategoryRequest.md) |                               | [optional]        |
 
 ### Return type
 
@@ -998,26 +973,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_lang_code_settings_get**
+
 > GetCategorySettingsResponse v2_categories_category_id_lang_code_settings_get(category_id, lang_code)
 
 Get settings for the Category
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1058,15 +1034,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_lang_code_settings_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **lang_code** | **str**| Language code of the category | [default to &#39;en&#39;]
+| Name            | Type    | Description                   | Notes             |
+| --------------- | ------- | ----------------------------- | ----------------- |
+| **category_id** | **str** | The ID of the category        |                   |
+| **lang_code**   | **str** | Language code of the category | [default to 'en'] |
 
 ### Return type
 
@@ -1078,26 +1051,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_lang_code_settings_put**
+
 > GetCategorySettingsResponse v2_categories_category_id_lang_code_settings_put(category_id, lang_code, update_article_settings_request=update_article_settings_request)
 
 Update settings for the category
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1140,16 +1114,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_lang_code_settings_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **lang_code** | **str**| Language code of the category | [default to &#39;en&#39;]
- **update_article_settings_request** | [**UpdateArticleSettingsRequest**](UpdateArticleSettingsRequest.md)|  | [optional] 
+| Name                                | Type                                                                | Description                   | Notes             |
+| ----------------------------------- | ------------------------------------------------------------------- | ----------------------------- | ----------------- |
+| **category_id**                     | **str**                                                             | The ID of the category        |                   |
+| **lang_code**                       | **str**                                                             | Language code of the category | [default to 'en'] |
+| **update_article_settings_request** | [**UpdateArticleSettingsRequest**](UpdateArticleSettingsRequest.md) |                               | [optional]        |
 
 ### Return type
 
@@ -1161,26 +1132,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_lang_code_update_description_put**
+
 > CustomerApiBaseResponse v2_categories_category_id_lang_code_update_description_put(category_id, lang_code, description=description)
 
 Update the category description
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1222,16 +1194,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_lang_code_update_description_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **lang_code** | **str**| Language code of the category | [default to &#39;en&#39;]
- **description** | **str**| The description of the category | [optional] 
+| Name            | Type    | Description                     | Notes             |
+| --------------- | ------- | ------------------------------- | ----------------- |
+| **category_id** | **str** | The ID of the category          |                   |
+| **lang_code**   | **str** | Language code of the category   | [default to 'en'] |
+| **description** | **str** | The description of the category | [optional]        |
 
 ### Return type
 
@@ -1243,26 +1212,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_lang_code_version_version_number_delete**
+
 > CustomerApiBaseResponse v2_categories_category_id_lang_code_version_version_number_delete(category_id, version_number, lang_code)
 
 Delete category Version
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1304,16 +1274,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_lang_code_version_version_number_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **version_number** | **int**| Version number of the category to be deleted | 
- **lang_code** | **str**| Language code of the category | [default to &#39;en&#39;]
+| Name               | Type    | Description                                  | Notes             |
+| ------------------ | ------- | -------------------------------------------- | ----------------- |
+| **category_id**    | **str** | The ID of the category                       |                   |
+| **version_number** | **int** | Version number of the category to be deleted |                   |
+| **lang_code**      | **str** | Language code of the category                | [default to 'en'] |
 
 ### Return type
 
@@ -1325,26 +1292,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_lang_codeversions_get**
+
 > GetCategoryVersionsResponse v2_categories_category_id_lang_codeversions_get(category_id, lang_code)
 
 Get category page versions
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1385,15 +1353,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_lang_codeversions_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **lang_code** | **str**| Language code of the category | [default to &#39;en&#39;]
+| Name            | Type    | Description                   | Notes             |
+| --------------- | ------- | ----------------------------- | ----------------- |
+| **category_id** | **str** | The ID of the category        |                   |
+| **lang_code**   | **str** | Language code of the category | [default to 'en'] |
 
 ### Return type
 
@@ -1405,26 +1370,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_publish_post**
+
 > BulkCreateCategoryResponse v2_categories_category_id_publish_post(category_id, publish_category_request=publish_category_request)
 
 Publishes an category with an id
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1466,15 +1432,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_publish_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **publish_category_request** | [**PublishCategoryRequest**](PublishCategoryRequest.md)|  | [optional] 
+| Name                         | Type                                                    | Description            | Notes      |
+| ---------------------------- | ------------------------------------------------------- | ---------------------- | ---------- |
+| **category_id**              | **str**                                                 | The ID of the category |            |
+| **publish_category_request** | [**PublishCategoryRequest**](PublishCategoryRequest.md) |                        | [optional] |
 
 ### Return type
 
@@ -1486,26 +1449,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_put**
+
 > UpdateCategoryResponse v2_categories_category_id_put(category_id, update_category_request=update_category_request)
 
 Update a category with the ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1547,15 +1511,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **update_category_request** | [**UpdateCategoryRequest**](UpdateCategoryRequest.md)|  | [optional] 
+| Name                        | Type                                                  | Description            | Notes      |
+| --------------------------- | ----------------------------------------------------- | ---------------------- | ---------- |
+| **category_id**             | **str**                                               | The ID of the category |            |
+| **update_category_request** | [**UpdateCategoryRequest**](UpdateCategoryRequest.md) |                        | [optional] |
 
 ### Return type
 
@@ -1567,26 +1528,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_settings_get**
+
 > GetCategorySettingsResponse v2_categories_category_id_settings_get(category_id)
 
 Get settings for the Category
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1626,14 +1588,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_settings_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
+| Name            | Type    | Description            | Notes |
+| --------------- | ------- | ---------------------- | ----- |
+| **category_id** | **str** | The ID of the category |       |
 
 ### Return type
 
@@ -1645,26 +1604,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_settings_put**
+
 > GetCategorySettingsResponse v2_categories_category_id_settings_put(category_id, update_article_settings_request=update_article_settings_request)
 
 Update settings for the category
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1706,15 +1666,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_settings_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **update_article_settings_request** | [**UpdateArticleSettingsRequest**](UpdateArticleSettingsRequest.md)|  | [optional] 
+| Name                                | Type                                                                | Description            | Notes      |
+| ----------------------------------- | ------------------------------------------------------------------- | ---------------------- | ---------- |
+| **category_id**                     | **str**                                                             | The ID of the category |            |
+| **update_article_settings_request** | [**UpdateArticleSettingsRequest**](UpdateArticleSettingsRequest.md) |                        | [optional] |
 
 ### Return type
 
@@ -1726,26 +1683,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_update_category_type_put**
+
 > CustomerApiBaseResponse v2_categories_category_id_update_category_type_put(category_id, category_type, user_id)
 
 Update the Category Type
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1787,16 +1745,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_update_category_type_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **category_type** | [**CategoryType**](.md)| Category type (0-Folder, 1-Page, 2-Index) | 
- **user_id** | **str**| The ID of the team account | 
+| Name              | Type                    | Description                               | Notes |
+| ----------------- | ----------------------- | ----------------------------------------- | ----- |
+| **category_id**   | **str**                 | The ID of the category                    |       |
+| **category_type** | [**CategoryType**](.md) | Category type (0-Folder, 1-Page, 2-Index) |       |
+| **user_id**       | **str**                 | The ID of the team account                |       |
 
 ### Return type
 
@@ -1808,26 +1763,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_update_description_put**
+
 > CustomerApiBaseResponse v2_categories_category_id_update_description_put(category_id, description=description)
 
 Update the category description
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1868,15 +1824,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_update_description_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **description** | **str**| The description of the category | [optional] 
+| Name            | Type    | Description                     | Notes      |
+| --------------- | ------- | ------------------------------- | ---------- |
+| **category_id** | **str** | The ID of the category          |            |
+| **description** | **str** | The description of the category | [optional] |
 
 ### Return type
 
@@ -1888,26 +1841,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_version_version_number_delete**
+
 > CustomerApiBaseResponse v2_categories_category_id_version_version_number_delete(category_id, version_number)
 
 Delete category Version
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1948,15 +1902,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_version_version_number_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **version_number** | **int**| Version number of the category to be deleted | 
+| Name               | Type    | Description                                  | Notes |
+| ------------------ | ------- | -------------------------------------------- | ----- |
+| **category_id**    | **str** | The ID of the category                       |       |
+| **version_number** | **int** | Version number of the category to be deleted |       |
 
 ### Return type
 
@@ -1968,26 +1919,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_versions_get**
+
 > GetCategoryVersionsResponse v2_categories_category_id_versions_get(category_id)
 
 Get category page versions
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -2027,14 +1979,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_versions_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
+| Name            | Type    | Description            | Notes |
+| --------------- | ------- | ---------------------- | ----- |
+| **category_id** | **str** | The ID of the category |       |
 
 ### Return type
 
@@ -2046,26 +1995,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_versions_lang_code_version_number_get**
+
 > GetCategoryContentResponse v2_categories_category_id_versions_lang_code_version_number_get(category_id, version_number, lang_code, is_for_display=is_for_display, append_sas_token=append_sas_token)
 
 Get category page content with an ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -2109,18 +2059,15 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_versions_lang_code_version_number_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **version_number** | **int**| Version number of the category | 
- **lang_code** | **str**| Language code of the category | [default to &#39;en&#39;]
- **is_for_display** | **bool**| Set this to true, if you are displaying the category to the end-user. If true, the content of snippets or variables appears in the category. Note: If the value is true, ensure that the category content is not passed for update category endpoints. | [optional] [default to False]
- **append_sas_token** | **bool**| Set this to false to exclude appending SAS token for images/files | [optional] [default to True]
+| Name                 | Type     | Description                                                                                                                                                                                                                                            | Notes                         |
+| -------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------- |
+| **category_id**      | **str**  | The ID of the category                                                                                                                                                                                                                                 |                               |
+| **version_number**   | **int**  | Version number of the category                                                                                                                                                                                                                         |                               |
+| **lang_code**        | **str**  | Language code of the category                                                                                                                                                                                                                          | [default to 'en']             |
+| **is_for_display**   | **bool** | Set this to true, if you are displaying the category to the end-user. If true, the content of snippets or variables appears in the category. Note: If the value is true, ensure that the category content is not passed for update category endpoints. | [optional] [default to False] |
+| **append_sas_token** | **bool** | Set this to false to exclude appending SAS token for images/files                                                                                                                                                                                      | [optional] [default to True]  |
 
 ### Return type
 
@@ -2132,26 +2079,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_category_id_versions_version_number_get**
+
 > GetCategoryContentResponse v2_categories_category_id_versions_version_number_get(category_id, version_number, is_for_display=is_for_display, append_sas_token=append_sas_token)
 
 Get category page content with an ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -2194,17 +2142,14 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_category_id_versions_version_number_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **category_id** | **str**| The ID of the category | 
- **version_number** | **int**| Version number of the category | 
- **is_for_display** | **bool**| Set this to true, if you are displaying the category to the end-user. If true, the content of snippets or variables appears in the category. Note: If the value is true, ensure that the category content is not passed for update category endpoints. | [optional] [default to False]
- **append_sas_token** | **bool**| Set this to false to exclude appending SAS token for images/files | [optional] [default to True]
+| Name                 | Type     | Description                                                                                                                                                                                                                                            | Notes                         |
+| -------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------- |
+| **category_id**      | **str**  | The ID of the category                                                                                                                                                                                                                                 |                               |
+| **version_number**   | **int**  | Version number of the category                                                                                                                                                                                                                         |                               |
+| **is_for_display**   | **bool** | Set this to true, if you are displaying the category to the end-user. If true, the content of snippets or variables appears in the category. Note: If the value is true, ensure that the category content is not passed for update category endpoints. | [optional] [default to False] |
+| **append_sas_token** | **bool** | Set this to false to exclude appending SAS token for images/files                                                                                                                                                                                      | [optional] [default to True]  |
 
 ### Return type
 
@@ -2216,26 +2161,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_post**
+
 > AddCategoryResponse v2_categories_post(add_category_request=add_category_request)
 
 Adds a new category
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -2276,14 +2222,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **add_category_request** | [**AddCategoryRequest**](AddCategoryRequest.md)|  | [optional] 
+| Name                     | Type                                            | Description | Notes      |
+| ------------------------ | ----------------------------------------------- | ----------- | ---------- |
+| **add_category_request** | [**AddCategoryRequest**](AddCategoryRequest.md) |             | [optional] |
 
 ### Return type
 
@@ -2295,26 +2238,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_categories_update_workflow_post**
+
 > CustomerApiBaseResponse v2_categories_update_workflow_post(update_category_workflow_status_request=update_category_workflow_status_request)
 
 Update workflow status of the page categories
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -2355,14 +2299,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling CategoriesApi->v2_categories_update_workflow_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **update_category_workflow_status_request** | [**UpdateCategoryWorkflowStatusRequest**](UpdateCategoryWorkflowStatusRequest.md)|  | [optional] 
+| Name                                        | Type                                                                              | Description | Notes      |
+| ------------------------------------------- | --------------------------------------------------------------------------------- | ----------- | ---------- |
+| **update_category_workflow_status_request** | [**UpdateCategoryWorkflowStatusRequest**](UpdateCategoryWorkflowStatusRequest.md) |             | [optional] |
 
 ### Return type
 
@@ -2374,15 +2315,14 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-

@@ -1,17 +1,16 @@
 # CategorySimpleVersionCustomer
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**version_number** | **int** | The currently fetched version number of this category page | [optional] 
-**created_by** | **str** | The ID of the user that created the category page | [optional] 
-**created_at** | **datetime** | The date the category page was created | [optional] 
-**modified_at** | **datetime** | The date the category page was last modified | [optional] 
-**base_version** | **int** | The base version of the currently fetched category page | [optional] 
-**status** | [**ArticleStatusCustomer**](ArticleStatusCustomer.md) | The status of the article: 0 - Draft, 3 - Published | [optional] 
-**profile_url** | **str** | The URL of team account&#39;s profile image | [optional] 
+| Name               | Type                                                  | Description                                                | Notes      |
+| ------------------ | ----------------------------------------------------- | ---------------------------------------------------------- | ---------- |
+| **version_number** | **int**                                               | The currently fetched version number of this category page | [optional] |
+| **created_by**     | **str**                                               | The ID of the user that created the category page          | [optional] |
+| **created_at**     | **datetime**                                          | The date the category page was created                     | [optional] |
+| **modified_at**    | **datetime**                                          | The date the category page was last modified               | [optional] |
+| **base_version**   | **int**                                               | The base version of the currently fetched category page    | [optional] |
+| **status**         | [**ArticleStatusCustomer**](ArticleStatusCustomer.md) | The status of the article: 0 - Draft, 3 - Published        | [optional] |
+| **profile_url**    | **str**                                               | The URL of team account's profile image                    | [optional] |
 
 ## Example
 
@@ -30,6 +29,5 @@ category_simple_version_customer_dict = category_simple_version_customer_instanc
 # create an instance of CategorySimpleVersionCustomer from a dict
 category_simple_version_customer_from_dict = CategorySimpleVersionCustomer.from_dict(category_simple_version_customer_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

@@ -4,6 +4,7 @@
 the Document360 REST API. Work here is maintenance, not feature design.
 
 ## Near term
+
 - Make regeneration reproducible. Capture the spec source and generator invocation
   in a script so a Document360 API change is a one-command refresh, not a manual
   restructure that drifts from the tests (as happened before 2.2.8).
@@ -13,6 +14,7 @@ the Document360 REST API. Work here is maintenance, not feature design.
   sibling `d361` package.
 
 ## Later
+
 - Resolve the nested-vs-flat layout question and settle on one.
 - Bring generated code under `mypy` without hand-edits (generator template tweaks
   or a scoped exclude).

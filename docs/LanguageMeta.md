@@ -1,13 +1,12 @@
 # LanguageMeta
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**code** | **str** |  | [optional] 
-**id** | **str** |  | [optional] 
-**version_id** | **str** |  | [optional] 
+| Name           | Type    | Description | Notes      |
+| -------------- | ------- | ----------- | ---------- |
+| **code**       | **str** |             | [optional] |
+| **id**         | **str** |             | [optional] |
+| **version_id** | **str** |             | [optional] |
 
 ## Example
 
@@ -26,6 +25,5 @@ language_meta_dict = language_meta_instance.to_dict()
 # create an instance of LanguageMeta from a dict
 language_meta_from_dict = LanguageMeta.from_dict(language_meta_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

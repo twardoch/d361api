@@ -2,45 +2,45 @@
 
 All URIs are relative to *https://apihub.document360.io*
 
-Method | HTTP request | Description
-------------- | ------------- | -------------
-[**v2_articles_article_id_delete**](ArticlesApi.md#v2_articles_article_id_delete) | **DELETE** /v2/Articles/{articleId} | Deletes an article with an ID
-[**v2_articles_article_id_fork_put**](ArticlesApi.md#v2_articles_article_id_fork_put) | **PUT** /v2/Articles/{articleId}/fork | Forks an article with an id
-[**v2_articles_article_id_lang_code_get**](ArticlesApi.md#v2_articles_article_id_lang_code_get) | **GET** /v2/Articles/{articleId}/{langCode} | Gets an article
-[**v2_articles_article_id_lang_code_publish_delete**](ArticlesApi.md#v2_articles_article_id_lang_code_publish_delete) | **DELETE** /v2/Articles/{articleId}/{langCode}/publish | Unpublishes an article with an id
-[**v2_articles_article_id_lang_code_publish_post**](ArticlesApi.md#v2_articles_article_id_lang_code_publish_post) | **POST** /v2/Articles/{articleId}/{langCode}/publish | Publishes an article with an id
-[**v2_articles_article_id_lang_code_put**](ArticlesApi.md#v2_articles_article_id_lang_code_put) | **PUT** /v2/Articles/{articleId}/{langCode} | Updates an article with the ID
-[**v2_articles_article_id_lang_code_settings_get**](ArticlesApi.md#v2_articles_article_id_lang_code_settings_get) | **GET** /v2/Articles/{articleId}/{langCode}/settings | Gets settings for the article
-[**v2_articles_article_id_lang_code_settings_put**](ArticlesApi.md#v2_articles_article_id_lang_code_settings_put) | **PUT** /v2/Articles/{articleId}/{langCode}/settings | Updates settings for the article
-[**v2_articles_article_id_lang_code_update_description_put**](ArticlesApi.md#v2_articles_article_id_lang_code_update_description_put) | **PUT** /v2/Articles/{articleId}/{langCode}/updateDescription | Update the Article Description
-[**v2_articles_article_id_lang_code_version_version_number_delete**](ArticlesApi.md#v2_articles_article_id_lang_code_version_version_number_delete) | **DELETE** /v2/Articles/{articleId}/{langCode}/version/{versionNumber} | Deletes an article version
-[**v2_articles_article_id_lang_code_versions_get**](ArticlesApi.md#v2_articles_article_id_lang_code_versions_get) | **GET** /v2/Articles/{articleId}/{langCode}/versions | Gets all article versions
-[**v2_articles_article_id_lang_code_versions_version_number_get**](ArticlesApi.md#v2_articles_article_id_lang_code_versions_version_number_get) | **GET** /v2/Articles/{articleId}/{langCode}/versions/{versionNumber} | Gets article by a version number
-[**v2_articles_article_id_publish_post**](ArticlesApi.md#v2_articles_article_id_publish_post) | **POST** /v2/Articles/{articleId}/publish | Publishes an article with an id
-[**v2_articles_article_id_settings_get**](ArticlesApi.md#v2_articles_article_id_settings_get) | **GET** /v2/Articles/{articleId}/settings | Gets settings for the article
-[**v2_articles_article_id_settings_put**](ArticlesApi.md#v2_articles_article_id_settings_put) | **PUT** /v2/Articles/{articleId}/settings | Updates settings for the article
-[**v2_articles_article_id_update_description_put**](ArticlesApi.md#v2_articles_article_id_update_description_put) | **PUT** /v2/Articles/{articleId}/updateDescription | Update the Article Description
-[**v2_articles_article_id_version_version_number_delete**](ArticlesApi.md#v2_articles_article_id_version_version_number_delete) | **DELETE** /v2/Articles/{articleId}/version/{versionNumber} | Deletes an article version
-[**v2_articles_article_id_versions_get**](ArticlesApi.md#v2_articles_article_id_versions_get) | **GET** /v2/Articles/{articleId}/versions | Gets all article versions
-[**v2_articles_article_id_versions_version_number_get**](ArticlesApi.md#v2_articles_article_id_versions_version_number_get) | **GET** /v2/Articles/{articleId}/versions/{versionNumber} | Gets article by a version number
-[**v2_articles_bulkcreate_post**](ArticlesApi.md#v2_articles_bulkcreate_post) | **POST** /v2/Articles/bulkcreate | Adds multiple articles
-[**v2_articles_bulkdelete_article_versions_delete**](ArticlesApi.md#v2_articles_bulkdelete_article_versions_delete) | **DELETE** /v2/Articles/bulkdelete-article-versions | Delete multiple article versions
-[**v2_articles_bulkdelete_delete**](ArticlesApi.md#v2_articles_bulkdelete_delete) | **DELETE** /v2/Articles/bulkdelete | Deletes multiple articles
-[**v2_articles_bulkpublish_lang_code_delete**](ArticlesApi.md#v2_articles_bulkpublish_lang_code_delete) | **DELETE** /v2/Articles/bulkpublish/{langCode} | Unpublishes multiple articles
-[**v2_articles_bulkpublish_lang_code_post**](ArticlesApi.md#v2_articles_bulkpublish_lang_code_post) | **POST** /v2/Articles/bulkpublish/{langCode} | Publishes multiple articles
-[**v2_articles_bulkupdate_put**](ArticlesApi.md#v2_articles_bulkupdate_put) | **PUT** /v2/Articles/bulkupdate | Updates multiple articles
-[**v2_articles_post**](ArticlesApi.md#v2_articles_post) | **POST** /v2/Articles | Adds an article to an existing category
-[**v2_articles_update_workflow_post**](ArticlesApi.md#v2_articles_update_workflow_post) | **POST** /v2/Articles/update-workflow | Update workflow status of the articles
-
+| Method                                                                                                                                              | HTTP request                                                           | Description                             |
+| --------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- | --------------------------------------- |
+| [**v2_articles_article_id_delete**](ArticlesApi.md#v2_articles_article_id_delete)                                                                   | **DELETE** /v2/Articles/{articleId}                                    | Deletes an article with an ID           |
+| [**v2_articles_article_id_fork_put**](ArticlesApi.md#v2_articles_article_id_fork_put)                                                               | **PUT** /v2/Articles/{articleId}/fork                                  | Forks an article with an id             |
+| [**v2_articles_article_id_lang_code_get**](ArticlesApi.md#v2_articles_article_id_lang_code_get)                                                     | **GET** /v2/Articles/{articleId}/{langCode}                            | Gets an article                         |
+| [**v2_articles_article_id_lang_code_publish_delete**](ArticlesApi.md#v2_articles_article_id_lang_code_publish_delete)                               | **DELETE** /v2/Articles/{articleId}/{langCode}/publish                 | Unpublishes an article with an id       |
+| [**v2_articles_article_id_lang_code_publish_post**](ArticlesApi.md#v2_articles_article_id_lang_code_publish_post)                                   | **POST** /v2/Articles/{articleId}/{langCode}/publish                   | Publishes an article with an id         |
+| [**v2_articles_article_id_lang_code_put**](ArticlesApi.md#v2_articles_article_id_lang_code_put)                                                     | **PUT** /v2/Articles/{articleId}/{langCode}                            | Updates an article with the ID          |
+| [**v2_articles_article_id_lang_code_settings_get**](ArticlesApi.md#v2_articles_article_id_lang_code_settings_get)                                   | **GET** /v2/Articles/{articleId}/{langCode}/settings                   | Gets settings for the article           |
+| [**v2_articles_article_id_lang_code_settings_put**](ArticlesApi.md#v2_articles_article_id_lang_code_settings_put)                                   | **PUT** /v2/Articles/{articleId}/{langCode}/settings                   | Updates settings for the article        |
+| [**v2_articles_article_id_lang_code_update_description_put**](ArticlesApi.md#v2_articles_article_id_lang_code_update_description_put)               | **PUT** /v2/Articles/{articleId}/{langCode}/updateDescription          | Update the Article Description          |
+| [**v2_articles_article_id_lang_code_version_version_number_delete**](ArticlesApi.md#v2_articles_article_id_lang_code_version_version_number_delete) | **DELETE** /v2/Articles/{articleId}/{langCode}/version/{versionNumber} | Deletes an article version              |
+| [**v2_articles_article_id_lang_code_versions_get**](ArticlesApi.md#v2_articles_article_id_lang_code_versions_get)                                   | **GET** /v2/Articles/{articleId}/{langCode}/versions                   | Gets all article versions               |
+| [**v2_articles_article_id_lang_code_versions_version_number_get**](ArticlesApi.md#v2_articles_article_id_lang_code_versions_version_number_get)     | **GET** /v2/Articles/{articleId}/{langCode}/versions/{versionNumber}   | Gets article by a version number        |
+| [**v2_articles_article_id_publish_post**](ArticlesApi.md#v2_articles_article_id_publish_post)                                                       | **POST** /v2/Articles/{articleId}/publish                              | Publishes an article with an id         |
+| [**v2_articles_article_id_settings_get**](ArticlesApi.md#v2_articles_article_id_settings_get)                                                       | **GET** /v2/Articles/{articleId}/settings                              | Gets settings for the article           |
+| [**v2_articles_article_id_settings_put**](ArticlesApi.md#v2_articles_article_id_settings_put)                                                       | **PUT** /v2/Articles/{articleId}/settings                              | Updates settings for the article        |
+| [**v2_articles_article_id_update_description_put**](ArticlesApi.md#v2_articles_article_id_update_description_put)                                   | **PUT** /v2/Articles/{articleId}/updateDescription                     | Update the Article Description          |
+| [**v2_articles_article_id_version_version_number_delete**](ArticlesApi.md#v2_articles_article_id_version_version_number_delete)                     | **DELETE** /v2/Articles/{articleId}/version/{versionNumber}            | Deletes an article version              |
+| [**v2_articles_article_id_versions_get**](ArticlesApi.md#v2_articles_article_id_versions_get)                                                       | **GET** /v2/Articles/{articleId}/versions                              | Gets all article versions               |
+| [**v2_articles_article_id_versions_version_number_get**](ArticlesApi.md#v2_articles_article_id_versions_version_number_get)                         | **GET** /v2/Articles/{articleId}/versions/{versionNumber}              | Gets article by a version number        |
+| [**v2_articles_bulkcreate_post**](ArticlesApi.md#v2_articles_bulkcreate_post)                                                                       | **POST** /v2/Articles/bulkcreate                                       | Adds multiple articles                  |
+| [**v2_articles_bulkdelete_article_versions_delete**](ArticlesApi.md#v2_articles_bulkdelete_article_versions_delete)                                 | **DELETE** /v2/Articles/bulkdelete-article-versions                    | Delete multiple article versions        |
+| [**v2_articles_bulkdelete_delete**](ArticlesApi.md#v2_articles_bulkdelete_delete)                                                                   | **DELETE** /v2/Articles/bulkdelete                                     | Deletes multiple articles               |
+| [**v2_articles_bulkpublish_lang_code_delete**](ArticlesApi.md#v2_articles_bulkpublish_lang_code_delete)                                             | **DELETE** /v2/Articles/bulkpublish/{langCode}                         | Unpublishes multiple articles           |
+| [**v2_articles_bulkpublish_lang_code_post**](ArticlesApi.md#v2_articles_bulkpublish_lang_code_post)                                                 | **POST** /v2/Articles/bulkpublish/{langCode}                           | Publishes multiple articles             |
+| [**v2_articles_bulkupdate_put**](ArticlesApi.md#v2_articles_bulkupdate_put)                                                                         | **PUT** /v2/Articles/bulkupdate                                        | Updates multiple articles               |
+| [**v2_articles_post**](ArticlesApi.md#v2_articles_post)                                                                                             | **POST** /v2/Articles                                                  | Adds an article to an existing category |
+| [**v2_articles_update_workflow_post**](ArticlesApi.md#v2_articles_update_workflow_post)                                                             | **POST** /v2/Articles/update-workflow                                  | Update workflow status of the articles  |
 
 # **v2_articles_article_id_delete**
+
 > CustomerApiBaseResponse v2_articles_article_id_delete(article_id)
 
 Deletes an article with an ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -80,14 +80,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
+| Name           | Type    | Description           | Notes |
+| -------------- | ------- | --------------------- | ----- |
+| **article_id** | **str** | The ID of the article |       |
 
 ### Return type
 
@@ -99,26 +96,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_fork_put**
+
 > ForkArticleVersionResponse v2_articles_article_id_fork_put(article_id, fork_article_version_request=fork_article_version_request)
 
 Forks an article with an id
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -160,15 +158,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_fork_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **fork_article_version_request** | [**ForkArticleVersionRequest**](ForkArticleVersionRequest.md)|  | [optional] 
+| Name                             | Type                                                          | Description           | Notes      |
+| -------------------------------- | ------------------------------------------------------------- | --------------------- | ---------- |
+| **article_id**                   | **str**                                                       | The ID of the article |            |
+| **fork_article_version_request** | [**ForkArticleVersionRequest**](ForkArticleVersionRequest.md) |                       | [optional] |
 
 ### Return type
 
@@ -180,26 +175,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_lang_code_get**
+
 > GetArticleResponseCustomer v2_articles_article_id_lang_code_get(article_id, lang_code, is_for_display=is_for_display, is_published=is_published, append_sas_token=append_sas_token)
 
 Gets an article
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -243,18 +239,15 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_lang_code_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **lang_code** | **str**| Language code of the article | [default to &#39;en&#39;]
- **is_for_display** | **bool**| Set this to true, if you are displaying the article to the end-user. If true, the content of snippets or variables appears in the article. Note: If the value is true, ensure that the article content is not passed for update article endpoints. | [optional] [default to False]
- **is_published** | **bool**| **true** : You will get the latest published version of the article. (If there are no published versions, then it will return the latest version)              **false** : To get the the latest version of the article | [optional] [default to False]
- **append_sas_token** | **bool**| Set this to false to exclude appending SAS token for images/files | [optional] [default to True]
+| Name                 | Type     | Description                                                                                                                                                                                                                                        | Notes                         |
+| -------------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| **article_id**       | **str**  | The ID of the article                                                                                                                                                                                                                              |                               |
+| **lang_code**        | **str**  | Language code of the article                                                                                                                                                                                                                       | [default to 'en']             |
+| **is_for_display**   | **bool** | Set this to true, if you are displaying the article to the end-user. If true, the content of snippets or variables appears in the article. Note: If the value is true, ensure that the article content is not passed for update article endpoints. | [optional] [default to False] |
+| **is_published**     | **bool** | **true** : You will get the latest published version of the article. (If there are no published versions, then it will return the latest version) **false** : To get the the latest version of the article                                         | [optional] [default to False] |
+| **append_sas_token** | **bool** | Set this to false to exclude appending SAS token for images/files                                                                                                                                                                                  | [optional] [default to True]  |
 
 ### Return type
 
@@ -266,26 +259,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_lang_code_publish_delete**
+
 > CreateArticleResponse v2_articles_article_id_lang_code_publish_delete(article_id, lang_code, unpublish_article_request=unpublish_article_request)
 
 Unpublishes an article with an id
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -328,16 +322,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_lang_code_publish_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **lang_code** | **str**| Language code of the article | [default to &#39;en&#39;]
- **unpublish_article_request** | [**UnpublishArticleRequest**](UnpublishArticleRequest.md)|  | [optional] 
+| Name                          | Type                                                      | Description                  | Notes             |
+| ----------------------------- | --------------------------------------------------------- | ---------------------------- | ----------------- |
+| **article_id**                | **str**                                                   | The ID of the article        |                   |
+| **lang_code**                 | **str**                                                   | Language code of the article | [default to 'en'] |
+| **unpublish_article_request** | [**UnpublishArticleRequest**](UnpublishArticleRequest.md) |                              | [optional]        |
 
 ### Return type
 
@@ -349,26 +340,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_lang_code_publish_post**
+
 > CreateArticleResponse v2_articles_article_id_lang_code_publish_post(article_id, lang_code, publish_article_request=publish_article_request)
 
 Publishes an article with an id
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -411,16 +403,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_lang_code_publish_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **lang_code** | **str**| Language code of the article | [default to &#39;en&#39;]
- **publish_article_request** | [**PublishArticleRequest**](PublishArticleRequest.md)|  | [optional] 
+| Name                        | Type                                                  | Description                  | Notes             |
+| --------------------------- | ----------------------------------------------------- | ---------------------------- | ----------------- |
+| **article_id**              | **str**                                               | The ID of the article        |                   |
+| **lang_code**               | **str**                                               | Language code of the article | [default to 'en'] |
+| **publish_article_request** | [**PublishArticleRequest**](PublishArticleRequest.md) |                              | [optional]        |
 
 ### Return type
 
@@ -432,26 +421,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_lang_code_put**
+
 > CreateArticleResponse v2_articles_article_id_lang_code_put(article_id, lang_code, update_article_request=update_article_request)
 
 Updates an article with the ID
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -494,16 +484,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_lang_code_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **lang_code** | **str**| Language code of the article | [default to &#39;en&#39;]
- **update_article_request** | [**UpdateArticleRequest**](UpdateArticleRequest.md)|  | [optional] 
+| Name                       | Type                                                | Description                  | Notes             |
+| -------------------------- | --------------------------------------------------- | ---------------------------- | ----------------- |
+| **article_id**             | **str**                                             | The ID of the article        |                   |
+| **lang_code**              | **str**                                             | Language code of the article | [default to 'en'] |
+| **update_article_request** | [**UpdateArticleRequest**](UpdateArticleRequest.md) |                              | [optional]        |
 
 ### Return type
 
@@ -515,26 +502,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_lang_code_settings_get**
+
 > GetArticleSettingsResponse v2_articles_article_id_lang_code_settings_get(article_id, lang_code)
 
 Gets settings for the article
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -575,15 +563,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_lang_code_settings_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **lang_code** | **str**| Language code of the article | [default to &#39;en&#39;]
+| Name           | Type    | Description                  | Notes             |
+| -------------- | ------- | ---------------------------- | ----------------- |
+| **article_id** | **str** | The ID of the article        |                   |
+| **lang_code**  | **str** | Language code of the article | [default to 'en'] |
 
 ### Return type
 
@@ -595,26 +580,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_lang_code_settings_put**
+
 > UpdateArticleSettingsResponseCustomer v2_articles_article_id_lang_code_settings_put(article_id, lang_code, update_article_settings_request=update_article_settings_request)
 
 Updates settings for the article
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -657,16 +643,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_lang_code_settings_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **lang_code** | **str**| Language code of the article | [default to &#39;en&#39;]
- **update_article_settings_request** | [**UpdateArticleSettingsRequest**](UpdateArticleSettingsRequest.md)|  | [optional] 
+| Name                                | Type                                                                | Description                  | Notes             |
+| ----------------------------------- | ------------------------------------------------------------------- | ---------------------------- | ----------------- |
+| **article_id**                      | **str**                                                             | The ID of the article        |                   |
+| **lang_code**                       | **str**                                                             | Language code of the article | [default to 'en'] |
+| **update_article_settings_request** | [**UpdateArticleSettingsRequest**](UpdateArticleSettingsRequest.md) |                              | [optional]        |
 
 ### Return type
 
@@ -678,26 +661,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_lang_code_update_description_put**
+
 > CustomerApiBaseResponse v2_articles_article_id_lang_code_update_description_put(article_id, lang_code, description=description)
 
 Update the Article Description
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -739,16 +723,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_lang_code_update_description_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **lang_code** | **str**| Language code of the article | [default to &#39;en&#39;]
- **description** | **str**| The description of the article | [optional] 
+| Name            | Type    | Description                    | Notes             |
+| --------------- | ------- | ------------------------------ | ----------------- |
+| **article_id**  | **str** | The ID of the article          |                   |
+| **lang_code**   | **str** | Language code of the article   | [default to 'en'] |
+| **description** | **str** | The description of the article | [optional]        |
 
 ### Return type
 
@@ -760,26 +741,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_lang_code_version_version_number_delete**
+
 > CustomerApiBaseResponse v2_articles_article_id_lang_code_version_version_number_delete(article_id, version_number, lang_code)
 
 Deletes an article version
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -821,16 +803,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_lang_code_version_version_number_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **version_number** | **int**| Version number of the article | 
- **lang_code** | **str**| Language code of the article | [default to &#39;en&#39;]
+| Name               | Type    | Description                   | Notes             |
+| ------------------ | ------- | ----------------------------- | ----------------- |
+| **article_id**     | **str** | The ID of the article         |                   |
+| **version_number** | **int** | Version number of the article |                   |
+| **lang_code**      | **str** | Language code of the article  | [default to 'en'] |
 
 ### Return type
 
@@ -842,26 +821,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_lang_code_versions_get**
+
 > GetArticleVersionsResponse v2_articles_article_id_lang_code_versions_get(article_id, lang_code)
 
 Gets all article versions
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -902,15 +882,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_lang_code_versions_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **lang_code** | **str**|  | [default to &#39;en&#39;]
+| Name           | Type    | Description           | Notes             |
+| -------------- | ------- | --------------------- | ----------------- |
+| **article_id** | **str** | The ID of the article |                   |
+| **lang_code**  | **str** |                       | [default to 'en'] |
 
 ### Return type
 
@@ -922,26 +899,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_lang_code_versions_version_number_get**
+
 > GetArticleVersionResponse v2_articles_article_id_lang_code_versions_version_number_get(article_id, version_number, lang_code, is_for_display=is_for_display, append_sas_token=append_sas_token)
 
 Gets article by a version number
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -985,18 +963,15 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_lang_code_versions_version_number_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **version_number** | **int**| Version number of the article | 
- **lang_code** | **str**| Language code of the article | [default to &#39;en&#39;]
- **is_for_display** | **bool**| Set this to true, if you are displaying the article to the end-user. If true, the content of snippets or variables appears in the article. Note: If the value is true, ensure that the article content is not passed for update article endpoints. | [optional] [default to False]
- **append_sas_token** | **bool**| Set this to false to exclude appending SAS token for images/files | [optional] [default to True]
+| Name                 | Type     | Description                                                                                                                                                                                                                                        | Notes                         |
+| -------------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| **article_id**       | **str**  | The ID of the article                                                                                                                                                                                                                              |                               |
+| **version_number**   | **int**  | Version number of the article                                                                                                                                                                                                                      |                               |
+| **lang_code**        | **str**  | Language code of the article                                                                                                                                                                                                                       | [default to 'en']             |
+| **is_for_display**   | **bool** | Set this to true, if you are displaying the article to the end-user. If true, the content of snippets or variables appears in the article. Note: If the value is true, ensure that the article content is not passed for update article endpoints. | [optional] [default to False] |
+| **append_sas_token** | **bool** | Set this to false to exclude appending SAS token for images/files                                                                                                                                                                                  | [optional] [default to True]  |
 
 ### Return type
 
@@ -1008,26 +983,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_publish_post**
+
 > CreateArticleResponse v2_articles_article_id_publish_post(article_id, publish_article_request=publish_article_request)
 
 Publishes an article with an id
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1069,15 +1045,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_publish_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **publish_article_request** | [**PublishArticleRequest**](PublishArticleRequest.md)|  | [optional] 
+| Name                        | Type                                                  | Description           | Notes      |
+| --------------------------- | ----------------------------------------------------- | --------------------- | ---------- |
+| **article_id**              | **str**                                               | The ID of the article |            |
+| **publish_article_request** | [**PublishArticleRequest**](PublishArticleRequest.md) |                       | [optional] |
 
 ### Return type
 
@@ -1089,26 +1062,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_settings_get**
+
 > GetArticleSettingsResponse v2_articles_article_id_settings_get(article_id)
 
 Gets settings for the article
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1148,14 +1122,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_settings_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
+| Name           | Type    | Description           | Notes |
+| -------------- | ------- | --------------------- | ----- |
+| **article_id** | **str** | The ID of the article |       |
 
 ### Return type
 
@@ -1167,26 +1138,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_settings_put**
+
 > UpdateArticleSettingsResponseCustomer v2_articles_article_id_settings_put(article_id, update_article_settings_request=update_article_settings_request)
 
 Updates settings for the article
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1228,15 +1200,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_settings_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **update_article_settings_request** | [**UpdateArticleSettingsRequest**](UpdateArticleSettingsRequest.md)|  | [optional] 
+| Name                                | Type                                                                | Description           | Notes      |
+| ----------------------------------- | ------------------------------------------------------------------- | --------------------- | ---------- |
+| **article_id**                      | **str**                                                             | The ID of the article |            |
+| **update_article_settings_request** | [**UpdateArticleSettingsRequest**](UpdateArticleSettingsRequest.md) |                       | [optional] |
 
 ### Return type
 
@@ -1248,26 +1217,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_update_description_put**
+
 > CustomerApiBaseResponse v2_articles_article_id_update_description_put(article_id, description=description)
 
 Update the Article Description
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1308,15 +1278,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_update_description_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **description** | **str**| The description of the article | [optional] 
+| Name            | Type    | Description                    | Notes      |
+| --------------- | ------- | ------------------------------ | ---------- |
+| **article_id**  | **str** | The ID of the article          |            |
+| **description** | **str** | The description of the article | [optional] |
 
 ### Return type
 
@@ -1328,26 +1295,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_version_version_number_delete**
+
 > CustomerApiBaseResponse v2_articles_article_id_version_version_number_delete(article_id, version_number)
 
 Deletes an article version
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1388,15 +1356,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_version_version_number_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **version_number** | **int**| Version number of the article | 
+| Name               | Type    | Description                   | Notes |
+| ------------------ | ------- | ----------------------------- | ----- |
+| **article_id**     | **str** | The ID of the article         |       |
+| **version_number** | **int** | Version number of the article |       |
 
 ### Return type
 
@@ -1408,26 +1373,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_versions_get**
+
 > GetArticleVersionsResponse v2_articles_article_id_versions_get(article_id)
 
 Gets all article versions
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1467,14 +1433,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_versions_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
+| Name           | Type    | Description           | Notes |
+| -------------- | ------- | --------------------- | ----- |
+| **article_id** | **str** | The ID of the article |       |
 
 ### Return type
 
@@ -1486,26 +1449,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_article_id_versions_version_number_get**
+
 > GetArticleVersionResponse v2_articles_article_id_versions_version_number_get(article_id, version_number, is_for_display=is_for_display, append_sas_token=append_sas_token)
 
 Gets article by a version number
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1548,17 +1512,14 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_article_id_versions_version_number_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **version_number** | **int**| Version number of the article | 
- **is_for_display** | **bool**| Set this to true, if you are displaying the article to the end-user. If true, the content of snippets or variables appears in the article. Note: If the value is true, ensure that the article content is not passed for update article endpoints. | [optional] [default to False]
- **append_sas_token** | **bool**| Set this to false to exclude appending SAS token for images/files | [optional] [default to True]
+| Name                 | Type     | Description                                                                                                                                                                                                                                        | Notes                         |
+| -------------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| **article_id**       | **str**  | The ID of the article                                                                                                                                                                                                                              |                               |
+| **version_number**   | **int**  | Version number of the article                                                                                                                                                                                                                      |                               |
+| **is_for_display**   | **bool** | Set this to true, if you are displaying the article to the end-user. If true, the content of snippets or variables appears in the article. Note: If the value is true, ensure that the article content is not passed for update article endpoints. | [optional] [default to False] |
+| **append_sas_token** | **bool** | Set this to false to exclude appending SAS token for images/files                                                                                                                                                                                  | [optional] [default to True]  |
 
 ### Return type
 
@@ -1570,26 +1531,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_bulkcreate_post**
+
 > BulkCreateArticleResponseCustomer v2_articles_bulkcreate_post(create_article_request=create_article_request)
 
 Adds multiple articles
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1630,14 +1592,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_bulkcreate_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **create_article_request** | [**List[CreateArticleRequest]**](CreateArticleRequest.md)|  | [optional] 
+| Name                       | Type                                                      | Description | Notes      |
+| -------------------------- | --------------------------------------------------------- | ----------- | ---------- |
+| **create_article_request** | [**List[CreateArticleRequest]**](CreateArticleRequest.md) |             | [optional] |
 
 ### Return type
 
@@ -1649,26 +1608,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_bulkdelete_article_versions_delete**
+
 > BulkDeleteArticleVersionResonse v2_articles_bulkdelete_article_versions_delete(article_id, lang_code, article_version_numbers)
 
 Delete multiple article versions
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1710,16 +1670,13 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_bulkdelete_article_versions_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_id** | **str**| The ID of the article | 
- **lang_code** | **str**| Language code of the article | 
- **article_version_numbers** | [**List[int]**](int.md)| Array of article version numbers | 
+| Name                        | Type                    | Description                      | Notes |
+| --------------------------- | ----------------------- | -------------------------------- | ----- |
+| **article_id**              | **str**                 | The ID of the article            |       |
+| **lang_code**               | **str**                 | Language code of the article     |       |
+| **article_version_numbers** | [**List[int]**](int.md) | Array of article version numbers |       |
 
 ### Return type
 
@@ -1731,26 +1688,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_bulkdelete_delete**
+
 > BulkDeleteArticleResponse v2_articles_bulkdelete_delete(article_ids)
 
 Deletes multiple articles
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1790,14 +1748,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_bulkdelete_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_ids** | [**List[str]**](str.md)| Array of article IDs | 
+| Name            | Type                    | Description          | Notes |
+| --------------- | ----------------------- | -------------------- | ----- |
+| **article_ids** | [**List[str]**](str.md) | Array of article IDs |       |
 
 ### Return type
 
@@ -1809,26 +1764,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_bulkpublish_lang_code_delete**
+
 > BulkUnpublishArticleResponse v2_articles_bulkpublish_lang_code_delete(lang_code, bulk_unpublish_article_request=bulk_unpublish_article_request)
 
 Unpublishes multiple articles
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1870,15 +1826,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_bulkpublish_lang_code_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **lang_code** | **str**| Language code of the article | [default to &#39;en&#39;]
- **bulk_unpublish_article_request** | [**BulkUnpublishArticleRequest**](BulkUnpublishArticleRequest.md)|  | [optional] 
+| Name                               | Type                                                              | Description                  | Notes             |
+| ---------------------------------- | ----------------------------------------------------------------- | ---------------------------- | ----------------- |
+| **lang_code**                      | **str**                                                           | Language code of the article | [default to 'en'] |
+| **bulk_unpublish_article_request** | [**BulkUnpublishArticleRequest**](BulkUnpublishArticleRequest.md) |                              | [optional]        |
 
 ### Return type
 
@@ -1890,26 +1843,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_bulkpublish_lang_code_post**
+
 > CreateArticleResponse v2_articles_bulkpublish_lang_code_post(lang_code, bulk_publish_article=bulk_publish_article)
 
 Publishes multiple articles
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -1951,15 +1905,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_bulkpublish_lang_code_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **lang_code** | **str**| Language code of the article | [default to &#39;en&#39;]
- **bulk_publish_article** | [**List[BulkPublishArticle]**](BulkPublishArticle.md)|  | [optional] 
+| Name                     | Type                                                  | Description                  | Notes             |
+| ------------------------ | ----------------------------------------------------- | ---------------------------- | ----------------- |
+| **lang_code**            | **str**                                               | Language code of the article | [default to 'en'] |
+| **bulk_publish_article** | [**List[BulkPublishArticle]**](BulkPublishArticle.md) |                              | [optional]        |
 
 ### Return type
 
@@ -1971,26 +1922,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_bulkupdate_put**
+
 > BulkUpdateArticleResponse v2_articles_bulkupdate_put(bulk_update_article=bulk_update_article)
 
 Updates multiple articles
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -2031,14 +1983,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_bulkupdate_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **bulk_update_article** | [**List[BulkUpdateArticle]**](BulkUpdateArticle.md)|  | [optional] 
+| Name                    | Type                                                | Description | Notes      |
+| ----------------------- | --------------------------------------------------- | ----------- | ---------- |
+| **bulk_update_article** | [**List[BulkUpdateArticle]**](BulkUpdateArticle.md) |             | [optional] |
 
 ### Return type
 
@@ -2050,26 +1999,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_post**
+
 > CreateArticleResponse v2_articles_post(create_article_request=create_article_request)
 
 Adds an article to an existing category
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -2110,14 +2060,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **create_article_request** | [**CreateArticleRequest**](CreateArticleRequest.md)|  | [optional] 
+| Name                       | Type                                                | Description | Notes      |
+| -------------------------- | --------------------------------------------------- | ----------- | ---------- |
+| **create_article_request** | [**CreateArticleRequest**](CreateArticleRequest.md) |             | [optional] |
 
 ### Return type
 
@@ -2129,26 +2076,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_articles_update_workflow_post**
+
 > CustomerApiBaseResponse v2_articles_update_workflow_post(article_update_workflow_request=article_update_workflow_request)
 
 Update workflow status of the articles
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -2189,14 +2137,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ArticlesApi->v2_articles_update_workflow_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **article_update_workflow_request** | [**ArticleUpdateWorkflowRequest**](ArticleUpdateWorkflowRequest.md)|  | [optional] 
+| Name                                | Type                                                                | Description | Notes      |
+| ----------------------------------- | ------------------------------------------------------------------- | ----------- | ---------- |
+| **article_update_workflow_request** | [**ArticleUpdateWorkflowRequest**](ArticleUpdateWorkflowRequest.md) |             | [optional] |
 
 ### Return type
 
@@ -2208,15 +2153,14 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-

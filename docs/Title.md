@@ -1,14 +1,13 @@
 # Title
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**value** | **str** | Markup text with occurrences highlighted. | [optional] 
-**match_level** | **str** | Indicates how well the attribute matched the search query. Can be: none, partial, full | [optional] 
-**fully_highlighted** | **bool** |  | [optional] 
-**matched_words** | **List[str]** | List of words from the query that matched the object. | [optional] 
+| Name                  | Type          | Description                                                                            | Notes      |
+| --------------------- | ------------- | -------------------------------------------------------------------------------------- | ---------- |
+| **value**             | **str**       | Markup text with occurrences highlighted.                                              | [optional] |
+| **match_level**       | **str**       | Indicates how well the attribute matched the search query. Can be: none, partial, full | [optional] |
+| **fully_highlighted** | **bool**      |                                                                                        | [optional] |
+| **matched_words**     | **List[str]** | List of words from the query that matched the object.                                  | [optional] |
 
 ## Example
 
@@ -27,6 +26,5 @@ title_dict = title_instance.to_dict()
 # create an instance of Title from a dict
 title_from_dict = Title.from_dict(title_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

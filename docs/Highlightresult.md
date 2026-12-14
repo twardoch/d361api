@@ -1,11 +1,10 @@
 # Highlightresult
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**title** | [**Title**](Title.md) |  | [optional] 
+| Name      | Type                  | Description | Notes      |
+| --------- | --------------------- | ----------- | ---------- |
+| **title** | [**Title**](Title.md) |             | [optional] |
 
 ## Example
 
@@ -24,6 +23,5 @@ highlightresult_dict = highlightresult_instance.to_dict()
 # create an instance of Highlightresult from a dict
 highlightresult_from_dict = Highlightresult.from_dict(highlightresult_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

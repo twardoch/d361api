@@ -1,15 +1,14 @@
 # ApiDocsImportDataCustomer
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**categories_created** | **int** | Total category created | [optional] 
-**articles_created** | **int** | Total article created | [optional] 
-**api_reference_id** | **str** | Api reference ID | [optional] 
-**errors** | [**List[ApiErrorAndWarningsData]**](ApiErrorAndWarningsData.md) | Error log response | [optional] 
-**alerts** | [**List[ApiErrorAndWarningsData]**](ApiErrorAndWarningsData.md) | Alerts log response | [optional] 
+| Name                   | Type                                                            | Description            | Notes      |
+| ---------------------- | --------------------------------------------------------------- | ---------------------- | ---------- |
+| **categories_created** | **int**                                                         | Total category created | [optional] |
+| **articles_created**   | **int**                                                         | Total article created  | [optional] |
+| **api_reference_id**   | **str**                                                         | Api reference ID       | [optional] |
+| **errors**             | [**List[ApiErrorAndWarningsData]**](ApiErrorAndWarningsData.md) | Error log response     | [optional] |
+| **alerts**             | [**List[ApiErrorAndWarningsData]**](ApiErrorAndWarningsData.md) | Alerts log response    | [optional] |
 
 ## Example
 
@@ -28,6 +27,5 @@ api_docs_import_data_customer_dict = api_docs_import_data_customer_instance.to_d
 # create an instance of ApiDocsImportDataCustomer from a dict
 api_docs_import_data_customer_from_dict = ApiDocsImportDataCustomer.from_dict(api_docs_import_data_customer_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

@@ -1,16 +1,15 @@
 # SearchProjectVersionResponseCustomerApi
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**data** | [**ArticleMatchedData**](ArticleMatchedData.md) |  | [optional] 
-**extension_data** | **object** | Extention data for customer API response | [optional] 
-**success** | **bool** | Status indication for customer API response | [optional] 
-**errors** | [**List[BaseError]**](BaseError.md) | Errors in the customer API response | [optional] 
-**warnings** | [**List[BaseWarning]**](BaseWarning.md) | Warnings in the customer API response | [optional] 
-**information** | [**List[BaseInformation]**](BaseInformation.md) | Information passed by the customer API response | [optional] 
+| Name               | Type                                            | Description                                     | Notes      |
+| ------------------ | ----------------------------------------------- | ----------------------------------------------- | ---------- |
+| **data**           | [**ArticleMatchedData**](ArticleMatchedData.md) |                                                 | [optional] |
+| **extension_data** | **object**                                      | Extention data for customer API response        | [optional] |
+| **success**        | **bool**                                        | Status indication for customer API response     | [optional] |
+| **errors**         | [**List[BaseError]**](BaseError.md)             | Errors in the customer API response             | [optional] |
+| **warnings**       | [**List[BaseWarning]**](BaseWarning.md)         | Warnings in the customer API response           | [optional] |
+| **information**    | [**List[BaseInformation]**](BaseInformation.md) | Information passed by the customer API response | [optional] |
 
 ## Example
 
@@ -29,6 +28,5 @@ search_project_version_response_customer_api_dict = search_project_version_respo
 # create an instance of SearchProjectVersionResponseCustomerApi from a dict
 search_project_version_response_customer_api_from_dict = SearchProjectVersionResponseCustomerApi.from_dict(search_project_version_response_customer_api_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

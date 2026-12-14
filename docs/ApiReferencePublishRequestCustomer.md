@@ -1,13 +1,12 @@
 # ApiReferencePublishRequestCustomer
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**api_reference_id** | **str** | The ID of the API reference | 
-**project_version_id** | **str** | The ID of the project version | 
-**user_id** | **str** | The ID of the team account | 
+| Name                   | Type    | Description                   | Notes |
+| ---------------------- | ------- | ----------------------------- | ----- |
+| **api_reference_id**   | **str** | The ID of the API reference   |       |
+| **project_version_id** | **str** | The ID of the project version |       |
+| **user_id**            | **str** | The ID of the team account    |       |
 
 ## Example
 
@@ -26,6 +25,5 @@ api_reference_publish_request_customer_dict = api_reference_publish_request_cust
 # create an instance of ApiReferencePublishRequestCustomer from a dict
 api_reference_publish_request_customer_from_dict = ApiReferencePublishRequestCustomer.from_dict(api_reference_publish_request_customer_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

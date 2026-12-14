@@ -1,12 +1,11 @@
 # NeedTranslationArticleData
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**id** | **str** | The ID of the article | [optional] 
-**category_id** | **str** | The ID of the category | [optional] 
+| Name            | Type    | Description            | Notes      |
+| --------------- | ------- | ---------------------- | ---------- |
+| **id**          | **str** | The ID of the article  | [optional] |
+| **category_id** | **str** | The ID of the category | [optional] |
 
 ## Example
 
@@ -25,6 +24,5 @@ need_translation_article_data_dict = need_translation_article_data_instance.to_d
 # create an instance of NeedTranslationArticleData from a dict
 need_translation_article_data_from_dict = NeedTranslationArticleData.from_dict(need_translation_article_data_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

@@ -1,12 +1,11 @@
 # VersionAccessInfo
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**version_name** | **str** |  | [optional] 
-**version_id** | **str** |  | [optional] 
+| Name             | Type    | Description | Notes      |
+| ---------------- | ------- | ----------- | ---------- |
+| **version_name** | **str** |             | [optional] |
+| **version_id**   | **str** |             | [optional] |
 
 ## Example
 
@@ -25,6 +24,5 @@ version_access_info_dict = version_access_info_instance.to_dict()
 # create an instance of VersionAccessInfo from a dict
 version_access_info_from_dict = VersionAccessInfo.from_dict(version_access_info_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

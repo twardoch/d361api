@@ -1,12 +1,11 @@
 # Content
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**value** | **str** | Markup text with occurrences highlighted. | [optional] 
-**match_level** | **str** | Indicates how well the attribute matched the search query. Can be: none, partial, full | [optional] 
+| Name            | Type    | Description                                                                            | Notes      |
+| --------------- | ------- | -------------------------------------------------------------------------------------- | ---------- |
+| **value**       | **str** | Markup text with occurrences highlighted.                                              | [optional] |
+| **match_level** | **str** | Indicates how well the attribute matched the search query. Can be: none, partial, full | [optional] |
 
 ## Example
 
@@ -25,6 +24,5 @@ content_dict = content_instance.to_dict()
 # create an instance of Content from a dict
 content_from_dict = Content.from_dict(content_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

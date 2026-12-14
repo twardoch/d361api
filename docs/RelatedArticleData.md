@@ -1,14 +1,13 @@
 # RelatedArticleData
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**id** | **str** | The ID of the article | [optional] 
-**title** | **str** | The title of the article | [optional] 
-**hidden** | **bool** | &#x60;True&#x60; indicates that the article is hidden | [optional] 
-**slug** | **str** | The slug of the article | [optional] 
+| Name       | Type     | Description                                   | Notes      |
+| ---------- | -------- | --------------------------------------------- | ---------- |
+| **id**     | **str**  | The ID of the article                         | [optional] |
+| **title**  | **str**  | The title of the article                      | [optional] |
+| **hidden** | **bool** | \`True\` indicates that the article is hidden | [optional] |
+| **slug**   | **str**  | The slug of the article                       | [optional] |
 
 ## Example
 
@@ -27,6 +26,5 @@ related_article_data_dict = related_article_data_instance.to_dict()
 # create an instance of RelatedArticleData from a dict
 related_article_data_from_dict = RelatedArticleData.from_dict(related_article_data_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

@@ -1,12 +1,11 @@
 # RoleSummaryCustomer
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**role_id** | **str** |  | [optional] 
-**role_name** | **str** |  | [optional] 
+| Name          | Type    | Description | Notes      |
+| ------------- | ------- | ----------- | ---------- |
+| **role_id**   | **str** |             | [optional] |
+| **role_name** | **str** |             | [optional] |
 
 ## Example
 
@@ -25,6 +24,5 @@ role_summary_customer_dict = role_summary_customer_instance.to_dict()
 # create an instance of RoleSummaryCustomer from a dict
 role_summary_customer_from_dict = RoleSummaryCustomer.from_dict(role_summary_customer_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

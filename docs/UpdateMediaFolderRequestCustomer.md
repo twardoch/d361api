@@ -1,14 +1,13 @@
 # UpdateMediaFolderRequestCustomer
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**name** | **str** | The new name for the folder being updated | [optional] 
-**order** | **int** | The order of the folder | [optional] 
-**folder_color** | **str** | The color of the folder - should be in hexadecimal color code format | [optional] 
-**is_starred** | **bool** | To update the folder as starred | [optional] 
+| Name             | Type     | Description                                                          | Notes      |
+| ---------------- | -------- | -------------------------------------------------------------------- | ---------- |
+| **name**         | **str**  | The new name for the folder being updated                            | [optional] |
+| **order**        | **int**  | The order of the folder                                              | [optional] |
+| **folder_color** | **str**  | The color of the folder - should be in hexadecimal color code format | [optional] |
+| **is_starred**   | **bool** | To update the folder as starred                                      | [optional] |
 
 ## Example
 
@@ -27,6 +26,5 @@ update_media_folder_request_customer_dict = update_media_folder_request_customer
 # create an instance of UpdateMediaFolderRequestCustomer from a dict
 update_media_folder_request_customer_from_dict = UpdateMediaFolderRequestCustomer.from_dict(update_media_folder_request_customer_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

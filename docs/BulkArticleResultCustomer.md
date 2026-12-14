@@ -1,13 +1,12 @@
 # BulkArticleResultCustomer
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**article_id** | **str** | Article ID that has updated | [optional] 
-**success** | **bool** | Indicates if articles creation was successful | [optional] 
-**details** | **str** | Additional information about articles creation status | [optional] 
+| Name           | Type     | Description                                           | Notes      |
+| -------------- | -------- | ----------------------------------------------------- | ---------- |
+| **article_id** | **str**  | Article ID that has updated                           | [optional] |
+| **success**    | **bool** | Indicates if articles creation was successful         | [optional] |
+| **details**    | **str**  | Additional information about articles creation status | [optional] |
 
 ## Example
 
@@ -26,6 +25,5 @@ bulk_article_result_customer_dict = bulk_article_result_customer_instance.to_dic
 # create an instance of BulkArticleResultCustomer from a dict
 bulk_article_result_customer_from_dict = BulkArticleResultCustomer.from_dict(bulk_article_result_customer_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

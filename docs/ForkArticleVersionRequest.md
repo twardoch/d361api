@@ -1,13 +1,12 @@
 # ForkArticleVersionRequest
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**version_number** | **int** | The version number of the article to be forked | 
-**user_id** | **str** | The ID of the team account that will be marked as the contributor of this fork | 
-**lang_code** | **str** | Language code of the article | 
+| Name               | Type    | Description                                                                    | Notes |
+| ------------------ | ------- | ------------------------------------------------------------------------------ | ----- |
+| **version_number** | **int** | The version number of the article to be forked                                 |       |
+| **user_id**        | **str** | The ID of the team account that will be marked as the contributor of this fork |       |
+| **lang_code**      | **str** | Language code of the article                                                   |       |
 
 ## Example
 
@@ -26,6 +25,5 @@ fork_article_version_request_dict = fork_article_version_request_instance.to_dic
 # create an instance of ForkArticleVersionRequest from a dict
 fork_article_version_request_from_dict = ForkArticleVersionRequest.from_dict(fork_article_version_request_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

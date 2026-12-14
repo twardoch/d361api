@@ -1,13 +1,12 @@
 # CategorySummaryCustomerV2
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**category_id** | **str** | The category ID to which the user should be given access. | [optional] 
-**project_version_id** | **str** | The project version ID to which the category belongs. | [optional] 
-**language_code** | **str** | The language to which the user should be given access. | [optional] 
+| Name                   | Type    | Description                                               | Notes      |
+| ---------------------- | ------- | --------------------------------------------------------- | ---------- |
+| **category_id**        | **str** | The category ID to which the user should be given access. | [optional] |
+| **project_version_id** | **str** | The project version ID to which the category belongs.     | [optional] |
+| **language_code**      | **str** | The language to which the user should be given access.    | [optional] |
 
 ## Example
 
@@ -26,6 +25,5 @@ category_summary_customer_v2_dict = category_summary_customer_v2_instance.to_dic
 # create an instance of CategorySummaryCustomerV2 from a dict
 category_summary_customer_v2_from_dict = CategorySummaryCustomerV2.from_dict(category_summary_customer_v2_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

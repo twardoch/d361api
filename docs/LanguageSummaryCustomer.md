@@ -1,12 +1,11 @@
 # LanguageSummaryCustomer
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**project_version_id** | **str** | The project version ID to which the user should be given access. | [optional] 
-**language_code** | **str** | The language to which the user should be given access. | [optional] 
+| Name                   | Type    | Description                                                      | Notes      |
+| ---------------------- | ------- | ---------------------------------------------------------------- | ---------- |
+| **project_version_id** | **str** | The project version ID to which the user should be given access. | [optional] |
+| **language_code**      | **str** | The language to which the user should be given access.           | [optional] |
 
 ## Example
 
@@ -25,6 +24,5 @@ language_summary_customer_dict = language_summary_customer_instance.to_dict()
 # create an instance of LanguageSummaryCustomer from a dict
 language_summary_customer_from_dict = LanguageSummaryCustomer.from_dict(language_summary_customer_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

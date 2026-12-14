@@ -1,13 +1,12 @@
 # PublishCategoryRequest
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**user_id** | **str** | The ID of the team account who is responsible for the publish | 
-**version_number** | **int** | The version number of the category | 
-**publish_message** | **str** | Publish message for the category | [optional] 
+| Name                | Type    | Description                                                   | Notes      |
+| ------------------- | ------- | ------------------------------------------------------------- | ---------- |
+| **user_id**         | **str** | The ID of the team account who is responsible for the publish |            |
+| **version_number**  | **int** | The version number of the category                            |            |
+| **publish_message** | **str** | Publish message for the category                              | [optional] |
 
 ## Example
 
@@ -26,6 +25,5 @@ publish_category_request_dict = publish_category_request_instance.to_dict()
 # create an instance of PublishCategoryRequest from a dict
 publish_category_request_from_dict = PublishCategoryRequest.from_dict(publish_category_request_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

@@ -1,12 +1,11 @@
 # AllFilesWithCountCustomer
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**all_files** | [**List[DeletedandStarredMetaDataCustomer]**](DeletedandStarredMetaDataCustomer.md) | Search file items from drive | [optional] 
-**count** | **int** | Total file count | [optional] 
+| Name          | Type                                                                                | Description                  | Notes      |
+| ------------- | ----------------------------------------------------------------------------------- | ---------------------------- | ---------- |
+| **all_files** | [**List[DeletedandStarredMetaDataCustomer]**](DeletedandStarredMetaDataCustomer.md) | Search file items from drive | [optional] |
+| **count**     | **int**                                                                             | Total file count             | [optional] |
 
 ## Example
 
@@ -25,6 +24,5 @@ all_files_with_count_customer_dict = all_files_with_count_customer_instance.to_d
 # create an instance of AllFilesWithCountCustomer from a dict
 all_files_with_count_customer_from_dict = AllFilesWithCountCustomer.from_dict(all_files_with_count_customer_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

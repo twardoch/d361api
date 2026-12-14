@@ -1,15 +1,14 @@
 # ProjectLanguage
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**language_id** | **str** | The ID of the language | [optional] 
-**language_code** | **str** | The code of the language | [optional] 
-**language_name** | **str** | The name of the language | [optional] 
-**is_set_as_default** | **bool** | &#x60;True&#x60; - Default language of the version; &#x60;False&#x60; - Non-default language of the version | [optional] 
-**country_flag_code** | **str** | The code of the country flag | [optional] 
+| Name                  | Type     | Description                                                                                 | Notes      |
+| --------------------- | -------- | ------------------------------------------------------------------------------------------- | ---------- |
+| **language_id**       | **str**  | The ID of the language                                                                      | [optional] |
+| **language_code**     | **str**  | The code of the language                                                                    | [optional] |
+| **language_name**     | **str**  | The name of the language                                                                    | [optional] |
+| **is_set_as_default** | **bool** | \`True\` - Default language of the version; \`False\` - Non-default language of the version | [optional] |
+| **country_flag_code** | **str**  | The code of the country flag                                                                | [optional] |
 
 ## Example
 
@@ -28,6 +27,5 @@ project_language_dict = project_language_instance.to_dict()
 # create an instance of ProjectLanguage from a dict
 project_language_from_dict = ProjectLanguage.from_dict(project_language_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

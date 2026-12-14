@@ -2,25 +2,25 @@
 
 All URIs are relative to *https://apihub.document360.io*
 
-Method | HTTP request | Description
-------------- | ------------- | -------------
-[**v2_project_versions_ask_ai_feedback_post**](ProjectVersionsApi.md#v2_project_versions_ask_ai_feedback_post) | **POST** /v2/ProjectVersions/ask-ai-feedback | Provide feedback for AI assistive search
-[**v2_project_versions_ask_eddy_post**](ProjectVersionsApi.md#v2_project_versions_ask_eddy_post) | **POST** /v2/ProjectVersions/ask-eddy | Perform AI assistive search within project version
-[**v2_project_versions_get**](ProjectVersionsApi.md#v2_project_versions_get) | **GET** /v2/ProjectVersions | Gets list of project versions
-[**v2_project_versions_project_version_id_apireferences_get**](ProjectVersionsApi.md#v2_project_versions_project_version_id_apireferences_get) | **GET** /v2/ProjectVersions/{projectVersionId}/apireferences | Gets list of api reference within project version
-[**v2_project_versions_project_version_id_articles_get**](ProjectVersionsApi.md#v2_project_versions_project_version_id_articles_get) | **GET** /v2/ProjectVersions/{projectVersionId}/articles | Gets list of articles within project version
-[**v2_project_versions_project_version_id_categories_get**](ProjectVersionsApi.md#v2_project_versions_project_version_id_categories_get) | **GET** /v2/ProjectVersions/{projectVersionId}/categories | Gets list of categories within project version
-[**v2_project_versions_project_version_id_lang_code_get**](ProjectVersionsApi.md#v2_project_versions_project_version_id_lang_code_get) | **GET** /v2/ProjectVersions/{projectVersionId}/{langCode} | Searches for a phrase inside project version
-
+| Method                                                                                                                                         | HTTP request                                                 | Description                                        |
+| ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ | -------------------------------------------------- |
+| [**v2_project_versions_ask_ai_feedback_post**](ProjectVersionsApi.md#v2_project_versions_ask_ai_feedback_post)                                 | **POST** /v2/ProjectVersions/ask-ai-feedback                 | Provide feedback for AI assistive search           |
+| [**v2_project_versions_ask_eddy_post**](ProjectVersionsApi.md#v2_project_versions_ask_eddy_post)                                               | **POST** /v2/ProjectVersions/ask-eddy                        | Perform AI assistive search within project version |
+| [**v2_project_versions_get**](ProjectVersionsApi.md#v2_project_versions_get)                                                                   | **GET** /v2/ProjectVersions                                  | Gets list of project versions                      |
+| [**v2_project_versions_project_version_id_apireferences_get**](ProjectVersionsApi.md#v2_project_versions_project_version_id_apireferences_get) | **GET** /v2/ProjectVersions/{projectVersionId}/apireferences | Gets list of api reference within project version  |
+| [**v2_project_versions_project_version_id_articles_get**](ProjectVersionsApi.md#v2_project_versions_project_version_id_articles_get)           | **GET** /v2/ProjectVersions/{projectVersionId}/articles      | Gets list of articles within project version       |
+| [**v2_project_versions_project_version_id_categories_get**](ProjectVersionsApi.md#v2_project_versions_project_version_id_categories_get)       | **GET** /v2/ProjectVersions/{projectVersionId}/categories    | Gets list of categories within project version     |
+| [**v2_project_versions_project_version_id_lang_code_get**](ProjectVersionsApi.md#v2_project_versions_project_version_id_lang_code_get)         | **GET** /v2/ProjectVersions/{projectVersionId}/{langCode}    | Searches for a phrase inside project version       |
 
 # **v2_project_versions_ask_ai_feedback_post**
+
 > BaseResponse v2_project_versions_ask_ai_feedback_post(public_apiai_feedback_request=public_apiai_feedback_request)
 
 Provide feedback for AI assistive search
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -61,14 +61,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ProjectVersionsApi->v2_project_versions_ask_ai_feedback_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **public_apiai_feedback_request** | [**PublicAPIAIFeedbackRequest**](PublicAPIAIFeedbackRequest.md)|  | [optional] 
+| Name                              | Type                                                            | Description | Notes      |
+| --------------------------------- | --------------------------------------------------------------- | ----------- | ---------- |
+| **public_apiai_feedback_request** | [**PublicAPIAIFeedbackRequest**](PublicAPIAIFeedbackRequest.md) |             | [optional] |
 
 ### Return type
 
@@ -80,26 +77,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_project_versions_ask_eddy_post**
+
 > AIAssistiveSearch v2_project_versions_ask_eddy_post(ai_assistive_search_request=ai_assistive_search_request)
 
 Perform AI assistive search within project version
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -140,14 +138,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ProjectVersionsApi->v2_project_versions_ask_eddy_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **ai_assistive_search_request** | [**AIAssistiveSearchRequest**](AIAssistiveSearchRequest.md)|  | [optional] 
+| Name                            | Type                                                        | Description | Notes      |
+| ------------------------------- | ----------------------------------------------------------- | ----------- | ---------- |
+| **ai_assistive_search_request** | [**AIAssistiveSearchRequest**](AIAssistiveSearchRequest.md) |             | [optional] |
 
 ### Return type
 
@@ -159,26 +154,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_project_versions_get**
+
 > GetProjectVersionsResponse v2_project_versions_get()
 
 Gets list of project versions
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -217,8 +213,6 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ProjectVersionsApi->v2_project_versions_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
 This endpoint does not need any parameter.
@@ -233,25 +227,26 @@ This endpoint does not need any parameter.
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_project_versions_project_version_id_apireferences_get**
+
 > GetApiReferenceDataResponseCustomer v2_project_versions_project_version_id_apireferences_get(project_version_id)
 
 Gets list of api reference within project version
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -291,14 +286,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ProjectVersionsApi->v2_project_versions_project_version_id_apireferences_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **project_version_id** | **str**|  | 
+| Name                   | Type    | Description | Notes |
+| ---------------------- | ------- | ----------- | ----- |
+| **project_version_id** | **str** |             |       |
 
 ### Return type
 
@@ -310,26 +302,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_project_versions_project_version_id_articles_get**
+
 > GetArticlesResponseCustomer v2_project_versions_project_version_id_articles_get(project_version_id, lang_code=lang_code)
 
 Gets list of articles within project version
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -370,15 +363,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ProjectVersionsApi->v2_project_versions_project_version_id_articles_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **project_version_id** | **str**| The ID of the project version | 
- **lang_code** | **str**| Get article in the project version that corresponds to the given language code. If the language code is empty, the default language of the project version will be taken into account | [optional] 
+| Name                   | Type    | Description                                                                                                                                                                           | Notes      |
+| ---------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| **project_version_id** | **str** | The ID of the project version                                                                                                                                                         |            |
+| **lang_code**          | **str** | Get article in the project version that corresponds to the given language code. If the language code is empty, the default language of the project version will be taken into account | [optional] |
 
 ### Return type
 
@@ -390,26 +380,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_project_versions_project_version_id_categories_get**
+
 > GetCategoriesResponse v2_project_versions_project_version_id_categories_get(project_version_id, exclude_articles=exclude_articles, lang_code=lang_code, include_category_description=include_category_description)
 
 Gets list of categories within project version
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -452,17 +443,14 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ProjectVersionsApi->v2_project_versions_project_version_id_categories_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **project_version_id** | **str**| The ID of the project version | 
- **exclude_articles** | **bool**| &#x60;True&#x60; - Articles will be excluded; &#x60;False&#x60; - Articles will be included | [optional] 
- **lang_code** | **str**| Get article in the project version that corresponds to the given language code. If the language code is empty, the default language of the project version will be taken into account | [optional] 
- **include_category_description** | **bool**| &#x60;True&#x60; - Include category description; &#x60;False&#x60; - Exclude category description | [optional] [default to False]
+| Name                             | Type     | Description                                                                                                                                                                           | Notes                         |
+| -------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| **project_version_id**           | **str**  | The ID of the project version                                                                                                                                                         |                               |
+| **exclude_articles**             | **bool** | \`True\` - Articles will be excluded; \`False\` - Articles will be included                                                                                                           | [optional]                    |
+| **lang_code**                    | **str**  | Get article in the project version that corresponds to the given language code. If the language code is empty, the default language of the project version will be taken into account | [optional]                    |
+| **include_category_description** | **bool** | \`True\` - Include category description; \`False\` - Exclude category description                                                                                                     | [optional] [default to False] |
 
 ### Return type
 
@@ -474,26 +462,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_project_versions_project_version_id_lang_code_get**
+
 > SearchProjectVersionResponseCustomerApi v2_project_versions_project_version_id_lang_code_get(project_version_id, lang_code, search_query=search_query, page=page, hits_per_page=hits_per_page)
 
 Searches for a phrase inside project version
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -537,18 +526,15 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ProjectVersionsApi->v2_project_versions_project_version_id_lang_code_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **project_version_id** | **str**| The ID of the project version | 
- **lang_code** | **str**| The language code of the article | [default to &#39;en&#39;]
- **search_query** | **str**| The phrase to search across all articles in the project version | [optional] 
- **page** | **int**| Specify the page to retrieve. Page numbers are zero-based. Therefore, to retrieve the 10th page, you need to set page&#x3D;9 | [optional] [default to 0]
- **hits_per_page** | **int**| Number of results per page | [optional] [default to 10]
+| Name                   | Type    | Description                                                                                                             | Notes                      |
+| ---------------------- | ------- | ----------------------------------------------------------------------------------------------------------------------- | -------------------------- |
+| **project_version_id** | **str** | The ID of the project version                                                                                           |                            |
+| **lang_code**          | **str** | The language code of the article                                                                                        | [default to 'en']          |
+| **search_query**       | **str** | The phrase to search across all articles in the project version                                                         | [optional]                 |
+| **page**               | **int** | Specify the page to retrieve. Page numbers are zero-based. Therefore, to retrieve the 10th page, you need to set page=9 | [optional] [default to 0]  |
+| **hits_per_page**      | **int** | Number of results per page                                                                                              | [optional] [default to 10] |
 
 ### Return type
 
@@ -560,15 +546,14 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-

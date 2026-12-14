@@ -1,14 +1,13 @@
 # BulkUnpublishCategoryRequest
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**categories** | [**List[BulkUnpublishCategory]**](BulkUnpublishCategory.md) | Details of the categories need to be unpublished | 
-**user_id** | **str** | The ID of the team account that will be marked as the contributor of this unpublish | 
-**project_version_id** | **str** | The project version ID where the category exists. | 
-**unpublish_message** | **str** | The unpublish message of the category | [optional] 
+| Name                   | Type                                                        | Description                                                                         | Notes      |
+| ---------------------- | ----------------------------------------------------------- | ----------------------------------------------------------------------------------- | ---------- |
+| **categories**         | [**List[BulkUnpublishCategory]**](BulkUnpublishCategory.md) | Details of the categories need to be unpublished                                    |            |
+| **user_id**            | **str**                                                     | The ID of the team account that will be marked as the contributor of this unpublish |            |
+| **project_version_id** | **str**                                                     | The project version ID where the category exists.                                   |            |
+| **unpublish_message**  | **str**                                                     | The unpublish message of the category                                               | [optional] |
 
 ## Example
 
@@ -27,6 +26,5 @@ bulk_unpublish_category_request_dict = bulk_unpublish_category_request_instance.
 # create an instance of BulkUnpublishCategoryRequest from a dict
 bulk_unpublish_category_request_from_dict = BulkUnpublishCategoryRequest.from_dict(bulk_unpublish_category_request_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

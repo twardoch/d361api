@@ -1,13 +1,12 @@
 # ApiDefinitionInforamtionCustomer
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**id** | **str** |  | [optional] 
-**name** | **str** |  | [optional] 
-**upload_type** | **str** |  | [optional] 
+| Name            | Type    | Description | Notes      |
+| --------------- | ------- | ----------- | ---------- |
+| **id**          | **str** |             | [optional] |
+| **name**        | **str** |             | [optional] |
+| **upload_type** | **str** |             | [optional] |
 
 ## Example
 
@@ -26,6 +25,5 @@ api_definition_inforamtion_customer_dict = api_definition_inforamtion_customer_i
 # create an instance of ApiDefinitionInforamtionCustomer from a dict
 api_definition_inforamtion_customer_from_dict = ApiDefinitionInforamtionCustomer.from_dict(api_definition_inforamtion_customer_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

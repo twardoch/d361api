@@ -1,12 +1,11 @@
 # ApiLogs
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**message** | **str** | Descriptive message represent the problem occur | [optional] 
-**pointer** | **str** | Path where the problem occur | [optional] 
+| Name        | Type    | Description                                     | Notes      |
+| ----------- | ------- | ----------------------------------------------- | ---------- |
+| **message** | **str** | Descriptive message represent the problem occur | [optional] |
+| **pointer** | **str** | Path where the problem occur                    | [optional] |
 
 ## Example
 
@@ -25,6 +24,5 @@ api_logs_dict = api_logs_instance.to_dict()
 # create an instance of ApiLogs from a dict
 api_logs_from_dict = ApiLogs.from_dict(api_logs_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

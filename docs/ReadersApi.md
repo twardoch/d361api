@@ -2,28 +2,28 @@
 
 All URIs are relative to *https://apihub.document360.io*
 
-Method | HTTP request | Description
-------------- | ------------- | -------------
-[**v2_readers_get**](ReadersApi.md#v2_readers_get) | **GET** /v2/Readers | Get all available readers from the project
-[**v2_readers_groups_get**](ReadersApi.md#v2_readers_groups_get) | **GET** /v2/Readers/groups | Get all reader groups
-[**v2_readers_groups_group_id_delete**](ReadersApi.md#v2_readers_groups_group_id_delete) | **DELETE** /v2/Readers/groups/{groupId} | Deletes a reader group
-[**v2_readers_groups_group_id_get**](ReadersApi.md#v2_readers_groups_group_id_get) | **GET** /v2/Readers/groups/{groupId} | Get a reader group via group id
-[**v2_readers_groups_group_id_put**](ReadersApi.md#v2_readers_groups_group_id_put) | **PUT** /v2/Readers/groups/{groupId} | Updates a reader group
-[**v2_readers_groups_post**](ReadersApi.md#v2_readers_groups_post) | **POST** /v2/Readers/groups | Add a new reader group
-[**v2_readers_jwt_delete**](ReadersApi.md#v2_readers_jwt_delete) | **DELETE** /v2/Readers/JWT | Deletes JWT readers from the project
-[**v2_readers_post**](ReadersApi.md#v2_readers_post) | **POST** /v2/Readers | Add a new reader
-[**v2_readers_reader_id_delete**](ReadersApi.md#v2_readers_reader_id_delete) | **DELETE** /v2/Readers/{readerId} | Deletes a reader from the project
-[**v2_readers_reader_id_put**](ReadersApi.md#v2_readers_reader_id_put) | **PUT** /v2/Readers/{readerId} | Updates a reader
-
+| Method                                                                                   | HTTP request                            | Description                                |
+| ---------------------------------------------------------------------------------------- | --------------------------------------- | ------------------------------------------ |
+| [**v2_readers_get**](ReadersApi.md#v2_readers_get)                                       | **GET** /v2/Readers                     | Get all available readers from the project |
+| [**v2_readers_groups_get**](ReadersApi.md#v2_readers_groups_get)                         | **GET** /v2/Readers/groups              | Get all reader groups                      |
+| [**v2_readers_groups_group_id_delete**](ReadersApi.md#v2_readers_groups_group_id_delete) | **DELETE** /v2/Readers/groups/{groupId} | Deletes a reader group                     |
+| [**v2_readers_groups_group_id_get**](ReadersApi.md#v2_readers_groups_group_id_get)       | **GET** /v2/Readers/groups/{groupId}    | Get a reader group via group id            |
+| [**v2_readers_groups_group_id_put**](ReadersApi.md#v2_readers_groups_group_id_put)       | **PUT** /v2/Readers/groups/{groupId}    | Updates a reader group                     |
+| [**v2_readers_groups_post**](ReadersApi.md#v2_readers_groups_post)                       | **POST** /v2/Readers/groups             | Add a new reader group                     |
+| [**v2_readers_jwt_delete**](ReadersApi.md#v2_readers_jwt_delete)                         | **DELETE** /v2/Readers/JWT              | Deletes JWT readers from the project       |
+| [**v2_readers_post**](ReadersApi.md#v2_readers_post)                                     | **POST** /v2/Readers                    | Add a new reader                           |
+| [**v2_readers_reader_id_delete**](ReadersApi.md#v2_readers_reader_id_delete)             | **DELETE** /v2/Readers/{readerId}       | Deletes a reader from the project          |
+| [**v2_readers_reader_id_put**](ReadersApi.md#v2_readers_reader_id_put)                   | **PUT** /v2/Readers/{readerId}          | Updates a reader                           |
 
 # **v2_readers_get**
+
 > GetReaderResponseCustomer v2_readers_get(off_set=off_set, search_email=search_email)
 
 Get all available readers from the project
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -64,15 +64,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ReadersApi->v2_readers_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **off_set** | **int**| Specify the pagination to be retrieved. Each pagination retrieves 5000 readers. The default value is 1. | [optional] [default to 1]
- **search_email** | **str**|  | [optional] 
+| Name             | Type    | Description                                                                                             | Notes                     |
+| ---------------- | ------- | ------------------------------------------------------------------------------------------------------- | ------------------------- |
+| **off_set**      | **int** | Specify the pagination to be retrieved. Each pagination retrieves 5000 readers. The default value is 1. | [optional] [default to 1] |
+| **search_email** | **str** |                                                                                                         | [optional]                |
 
 ### Return type
 
@@ -84,25 +81,26 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_readers_groups_get**
+
 > ReaderGroupCustomerV2ListCustomerApiResponse v2_readers_groups_get(off_set=off_set, exclude_readers=exclude_readers)
 
 Get all reader groups
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -143,15 +141,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ReadersApi->v2_readers_groups_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **off_set** | **int**| Specify the pagination to be retrieved. Each pagination retrieves 5 reader groups. The default value is 1. | [optional] [default to 1]
- **exclude_readers** | **bool**| &#x60;True&#x60; - Readers will be excluded; &#x60;False&#x60; - Readers will be included | [optional] [default to False]
+| Name                | Type     | Description                                                                                                | Notes                         |
+| ------------------- | -------- | ---------------------------------------------------------------------------------------------------------- | ----------------------------- |
+| **off_set**         | **int**  | Specify the pagination to be retrieved. Each pagination retrieves 5 reader groups. The default value is 1. | [optional] [default to 1]     |
+| **exclude_readers** | **bool** | \`True\` - Readers will be excluded; \`False\` - Readers will be included                                  | [optional] [default to False] |
 
 ### Return type
 
@@ -163,25 +158,26 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_readers_groups_group_id_delete**
+
 > CustomerApiBaseResponse v2_readers_groups_group_id_delete(group_id)
 
 Deletes a reader group
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -221,14 +217,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ReadersApi->v2_readers_groups_group_id_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **group_id** | **str**| The ID of the reader group to be deleted | 
+| Name         | Type    | Description                              | Notes |
+| ------------ | ------- | ---------------------------------------- | ----- |
+| **group_id** | **str** | The ID of the reader group to be deleted |       |
 
 ### Return type
 
@@ -240,26 +233,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_readers_groups_group_id_get**
+
 > ReaderGroupCustomerV2CustomerApiResponse v2_readers_groups_group_id_get(group_id, off_set=off_set)
 
 Get a reader group via group id
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -300,15 +294,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ReadersApi->v2_readers_groups_group_id_get: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **group_id** | **str**| The ID of the reader group | 
- **off_set** | **int**| Specify the pagination to be retrieved. Each pagination retrieves 5000 readers. The default value is 1. | [optional] [default to 1]
+| Name         | Type    | Description                                                                                             | Notes                     |
+| ------------ | ------- | ------------------------------------------------------------------------------------------------------- | ------------------------- |
+| **group_id** | **str** | The ID of the reader group                                                                              |                           |
+| **off_set**  | **int** | Specify the pagination to be retrieved. Each pagination retrieves 5000 readers. The default value is 1. | [optional] [default to 1] |
 
 ### Return type
 
@@ -320,26 +311,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_readers_groups_group_id_put**
+
 > BooleanCustomerApiResponse v2_readers_groups_group_id_put(group_id, update_reader_group_request_v2=update_reader_group_request_v2)
 
 Updates a reader group
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -381,15 +373,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ReadersApi->v2_readers_groups_group_id_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **group_id** | **str**| The ID of the reader group | 
- **update_reader_group_request_v2** | [**UpdateReaderGroupRequestV2**](UpdateReaderGroupRequestV2.md)|  | [optional] 
+| Name                               | Type                                                            | Description                | Notes      |
+| ---------------------------------- | --------------------------------------------------------------- | -------------------------- | ---------- |
+| **group_id**                       | **str**                                                         | The ID of the reader group |            |
+| **update_reader_group_request_v2** | [**UpdateReaderGroupRequestV2**](UpdateReaderGroupRequestV2.md) |                            | [optional] |
 
 ### Return type
 
@@ -401,26 +390,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_readers_groups_post**
+
 > StringCustomerApiResponse v2_readers_groups_post(add_reader_group_request_v2=add_reader_group_request_v2)
 
 Add a new reader group
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -461,14 +451,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ReadersApi->v2_readers_groups_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **add_reader_group_request_v2** | [**AddReaderGroupRequestV2**](AddReaderGroupRequestV2.md)|  | [optional] 
+| Name                            | Type                                                      | Description | Notes      |
+| ------------------------------- | --------------------------------------------------------- | ----------- | ---------- |
+| **add_reader_group_request_v2** | [**AddReaderGroupRequestV2**](AddReaderGroupRequestV2.md) |             | [optional] |
 
 ### Return type
 
@@ -480,26 +467,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_readers_jwt_delete**
+
 > CustomerApiBaseResponse v2_readers_jwt_delete(email_ids=email_ids)
 
 Deletes JWT readers from the project
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -539,14 +527,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ReadersApi->v2_readers_jwt_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **email_ids** | [**List[str]**](str.md)|  | [optional] 
+| Name          | Type                    | Description | Notes      |
+| ------------- | ----------------------- | ----------- | ---------- |
+| **email_ids** | [**List[str]**](str.md) |             | [optional] |
 
 ### Return type
 
@@ -558,26 +543,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_readers_post**
+
 > StringCustomerApiResponse v2_readers_post(add_reader_request_v2=add_reader_request_v2)
 
 Add a new reader
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -618,14 +604,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ReadersApi->v2_readers_post: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **add_reader_request_v2** | [**AddReaderRequestV2**](AddReaderRequestV2.md)|  | [optional] 
+| Name                      | Type                                            | Description | Notes      |
+| ------------------------- | ----------------------------------------------- | ----------- | ---------- |
+| **add_reader_request_v2** | [**AddReaderRequestV2**](AddReaderRequestV2.md) |             | [optional] |
 
 ### Return type
 
@@ -637,26 +620,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_readers_reader_id_delete**
+
 > CustomerApiBaseResponse v2_readers_reader_id_delete(reader_id)
 
 Deletes a reader from the project
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -696,14 +680,11 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ReadersApi->v2_readers_reader_id_delete: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **reader_id** | **str**| The ID of the reader to be deleted | 
+| Name          | Type    | Description                        | Notes |
+| ------------- | ------- | ---------------------------------- | ----- |
+| **reader_id** | **str** | The ID of the reader to be deleted |       |
 
 ### Return type
 
@@ -715,26 +696,27 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: Not defined
- - **Accept**: application/json
+- **Content-Type**: Not defined
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
 
 # **v2_readers_reader_id_put**
+
 > BooleanCustomerApiResponse v2_readers_reader_id_put(reader_id, update_reader_request_v2=update_reader_request_v2)
 
 Updates a reader
 
 ### Example
 
-* Api Key Authentication (api_token):
+- Api Key Authentication (api_token):
 
 ```python
 import d361api
@@ -776,15 +758,12 @@ async with d361api.ApiClient(configuration) as api_client:
         print("Exception when calling ReadersApi->v2_readers_reader_id_put: %s\n" % e)
 ```
 
-
-
 ### Parameters
 
-
-Name | Type | Description  | Notes
-------------- | ------------- | ------------- | -------------
- **reader_id** | **str**|  | 
- **update_reader_request_v2** | [**UpdateReaderRequestV2**](UpdateReaderRequestV2.md)|  | [optional] 
+| Name                         | Type                                                  | Description | Notes      |
+| ---------------------------- | ----------------------------------------------------- | ----------- | ---------- |
+| **reader_id**                | **str**                                               |             |            |
+| **update_reader_request_v2** | [**UpdateReaderRequestV2**](UpdateReaderRequestV2.md) |             | [optional] |
 
 ### Return type
 
@@ -796,15 +775,14 @@ Name | Type | Description  | Notes
 
 ### HTTP request headers
 
- - **Content-Type**: application/json-patch+json, application/json, text/json, application/*+json
- - **Accept**: application/json
+- **Content-Type**: application/json-patch+json, application/json, text/json, application/\*+json
+- **Accept**: application/json
 
 ### HTTP response details
 
 | Status code | Description | Response headers |
-|-------------|-------------|------------------|
-**200** | Success |  -  |
-**400** | Bad Request |  -  |
+| ----------- | ----------- | ---------------- |
+| **200**     | Success     | -                |
+| **400**     | Bad Request | -                |
 
 [[Back to top]](#) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to Model list]](../README.md#documentation-for-models) [[Back to README]](../README.md)
-

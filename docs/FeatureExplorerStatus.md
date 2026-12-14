@@ -1,16 +1,15 @@
 # FeatureExplorerStatus
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**feature_usage_score** | **float** |  | [optional] 
-**section** | [**SectionTypeEnum**](SectionTypeEnum.md) |  | [optional] 
-**feature_id** | **str** |  | [optional] 
-**feature_name** | [**FeatureListEnum**](FeatureListEnum.md) |  | [optional] 
-**advanced_feature_user_role** | [**FeatureExplorerUserRoleEnum**](FeatureExplorerUserRoleEnum.md) |  | [optional] 
-**feature_explorer_user_analytics** | [**FeatureExplorerUserAnalyticsEntity**](FeatureExplorerUserAnalyticsEntity.md) |  | [optional] 
+| Name                                | Type                                                                            | Description | Notes      |
+| ----------------------------------- | ------------------------------------------------------------------------------- | ----------- | ---------- |
+| **feature_usage_score**             | **float**                                                                       |             | [optional] |
+| **section**                         | [**SectionTypeEnum**](SectionTypeEnum.md)                                       |             | [optional] |
+| **feature_id**                      | **str**                                                                         |             | [optional] |
+| **feature_name**                    | [**FeatureListEnum**](FeatureListEnum.md)                                       |             | [optional] |
+| **advanced_feature_user_role**      | [**FeatureExplorerUserRoleEnum**](FeatureExplorerUserRoleEnum.md)               |             | [optional] |
+| **feature_explorer_user_analytics** | [**FeatureExplorerUserAnalyticsEntity**](FeatureExplorerUserAnalyticsEntity.md) |             | [optional] |
 
 ## Example
 
@@ -29,6 +28,5 @@ feature_explorer_status_dict = feature_explorer_status_instance.to_dict()
 # create an instance of FeatureExplorerStatus from a dict
 feature_explorer_status_from_dict = FeatureExplorerStatus.from_dict(feature_explorer_status_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

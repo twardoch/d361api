@@ -1,12 +1,11 @@
 # DateRange
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**after** | **datetime** | Filter the articles which are all modified after the given date | [optional] 
-**before** | **datetime** | Filter the articles which are all modified before the given date | [optional] 
+| Name       | Type         | Description                                                      | Notes      |
+| ---------- | ------------ | ---------------------------------------------------------------- | ---------- |
+| **after**  | **datetime** | Filter the articles which are all modified after the given date  | [optional] |
+| **before** | **datetime** | Filter the articles which are all modified before the given date | [optional] |
 
 ## Example
 
@@ -25,6 +24,5 @@ date_range_dict = date_range_instance.to_dict()
 # create an instance of DateRange from a dict
 date_range_from_dict = DateRange.from_dict(date_range_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

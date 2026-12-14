@@ -1,14 +1,13 @@
 # TrophyStatus
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**first** | **bool** |  | [optional] 
-**second** | **bool** |  | [optional] 
-**third** | **bool** |  | [optional] 
-**fourth** | **bool** |  | [optional] 
+| Name       | Type     | Description | Notes      |
+| ---------- | -------- | ----------- | ---------- |
+| **first**  | **bool** |             | [optional] |
+| **second** | **bool** |             | [optional] |
+| **third**  | **bool** |             | [optional] |
+| **fourth** | **bool** |             | [optional] |
 
 ## Example
 
@@ -27,6 +26,5 @@ trophy_status_dict = trophy_status_instance.to_dict()
 # create an instance of TrophyStatus from a dict
 trophy_status_from_dict = TrophyStatus.from_dict(trophy_status_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

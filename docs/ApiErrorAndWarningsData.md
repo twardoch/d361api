@@ -1,12 +1,11 @@
 # ApiErrorAndWarningsData
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**message** | **str** | Descriptive message of the problem | [optional] 
-**pointer** | **str** | Path where the problem occures | [optional] 
+| Name        | Type    | Description                        | Notes      |
+| ----------- | ------- | ---------------------------------- | ---------- |
+| **message** | **str** | Descriptive message of the problem | [optional] |
+| **pointer** | **str** | Path where the problem occures     | [optional] |
 
 ## Example
 
@@ -25,6 +24,5 @@ api_error_and_warnings_data_dict = api_error_and_warnings_data_instance.to_dict(
 # create an instance of ApiErrorAndWarningsData from a dict
 api_error_and_warnings_data_from_dict = ApiErrorAndWarningsData.from_dict(api_error_and_warnings_data_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-

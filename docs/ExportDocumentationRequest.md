@@ -1,17 +1,16 @@
 # ExportDocumentationRequest
 
-
 ## Properties
 
-Name | Type | Description | Notes
------------- | ------------- | ------------- | -------------
-**entity** | **str** |  | [optional] 
-**version_id** | **List[str]** |  | [optional] 
-**selected_languages** | [**List[LanguageMeta]**](LanguageMeta.md) |  | [optional] 
-**selected_categories** | [**List[CategoryMeta]**](CategoryMeta.md) |  | [optional] 
-**exclude_media_files** | **bool** |  | [optional] 
-**filter_by_article_modified_at** | [**DateRange**](DateRange.md) |  | [optional] 
-**export_type** | [**ExportType**](ExportType.md) |  | [optional] 
+| Name                              | Type                                      | Description | Notes      |
+| --------------------------------- | ----------------------------------------- | ----------- | ---------- |
+| **entity**                        | **str**                                   |             | [optional] |
+| **version_id**                    | **List[str]**                             |             | [optional] |
+| **selected_languages**            | [**List[LanguageMeta]**](LanguageMeta.md) |             | [optional] |
+| **selected_categories**           | [**List[CategoryMeta]**](CategoryMeta.md) |             | [optional] |
+| **exclude_media_files**           | **bool**                                  |             | [optional] |
+| **filter_by_article_modified_at** | [**DateRange**](DateRange.md)             |             | [optional] |
+| **export_type**                   | [**ExportType**](ExportType.md)           |             | [optional] |
 
 ## Example
 
@@ -30,6 +29,5 @@ export_documentation_request_dict = export_documentation_request_instance.to_dic
 # create an instance of ExportDocumentationRequest from a dict
 export_documentation_request_from_dict = ExportDocumentationRequest.from_dict(export_documentation_request_dict)
 ```
+
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
-
-
